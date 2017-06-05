@@ -1,0 +1,1 @@
+I think this is a common footer element on all Wiki pages.
