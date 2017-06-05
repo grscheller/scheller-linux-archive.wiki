@@ -1,0 +1,11 @@
+# Welcome to the scheller-linux-archive wiki!
+## Just getting a feel for GITHUB's GUI Markdown editor.
+### Write to edit
+1. Use buttons to add Markdown elements.
+2. Using Markdown edit mode
+### Preview to see what you got
+1. Can use this to test Markdown
+2. Cut down on Markdown commits
+## Can insert images:![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
+
+
