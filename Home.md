@@ -1,6 +1,6 @@
-# grcheller software development wiki [Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
+# grcheller software development wiki[Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
 ## Eventual purpose
-1. Eventually this wiki will become my (functional?) software development blog.
+1. Eventually this wiki will become my functional software development blog.
 
 ## Link to [second page](SecondPage)
