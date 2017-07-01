@@ -1,4 +1,4 @@
-# grcheller software development wiki
+# grscheller's software development wiki
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
 ## Eventual purpose
