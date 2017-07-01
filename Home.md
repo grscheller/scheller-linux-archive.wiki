@@ -1,8 +1,8 @@
 # Welcome to the scheller-linux-archive wiki!
-## Overview
+## Overview:
 ### Eventual purpose
 1. Eventually this wiki will become my (functional?) software development blog.
-## Just getting a feel for GitHub's GUI Markdown editor.
+## Just getting a feel for GitHub's GUI Markdown edito:
 ### Write to edit
 1. Use buttons to add Markdown elements.
 2. Using Markdown edit mode
