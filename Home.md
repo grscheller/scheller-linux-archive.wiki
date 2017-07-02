@@ -1,7 +1,7 @@
 # grscheller software development blog
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-## \[2017-07-02\] My functional evolution as a Scala Developer:
+## My evolution as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
@@ -14,7 +14,7 @@
 Currently, I am somewhere between steps 6 and 7.  I might go back and try Haskell
 again to help me tackle step 8.
 
-## \[2017-07-02\] My development as a Scala programmer:
+## My Scala programmer background \[2017-07-02\]:
 I don't come from a Java OOP background.  Python run-time OOP allowed me to finally
 understand C++ style compile-time OOP.  Professionally I have been able to apply these OOP skills to write
 very OOP MATLAB GUI programs, but my experience has been primarily in imperative non-OOP scientific applications programmer for the Department of Defense.
@@ -26,7 +26,7 @@ Foundation Class Libraries to be disgusted with it.
 For some reason one day, I decided to teach myself Lisp.  This is something I totally failed at while a
 physics undergraduate in the early 1980's.  I wished to see if my increased level of programming maturity
 would allow me to learn it.  This led be to Racket(PLT Scheme) and eventually playing with Haskell.
-I have struggled with Haskell and I have not yet beyond a beginner level.  Despite a master's degree
+I have struggled with Haskell and I am not yet beyond a beginner level.  Despite a master's degree
 in mathematics, I found understanding its Category Theory aspects difficult.  I tried using the book
 [Real World Haskell](http://book.realworldhaskell.org/) by Bryan O'Sullivan, Don Stewart, and John Goerzen
 but was not ready for it.
@@ -40,4 +40,4 @@ Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming Languag
 progress working through this book 
 [here](https://github.com/grscheller/scheller-linux-archive/tree/master/fpinscala).
 
-At this point, I am best described as a Functional Programming enthusiast/hobbyist. 
+At this point, I am best described as a functional programming enthusiast/hobbyist. 
