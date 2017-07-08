@@ -35,7 +35,9 @@ helpful to me.
 
 After reading some of the Functional Programming academic papers, I decided I needed a good FP tutorial.
 For the past year or so, I have been working my way through the book 
-[Functional Programming in Scala](https://www.manning.com/books/functional-programming-in-scala) by
+[Functional Programming in Scala]
+(https://www.manning.com/books/functional-programming-in-scala)
+by
 Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming Language.  You can follow my
 progress working through this book 
 [here](https://github.com/grscheller/scheller-linux-archive/tree/master/fpinscala).
