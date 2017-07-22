@@ -1,4 +1,4 @@
-# grscheller software development blog
+# Software Development Blog
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
 ## My evolution as a FP Scala Developer \[2017-07-02\]:
