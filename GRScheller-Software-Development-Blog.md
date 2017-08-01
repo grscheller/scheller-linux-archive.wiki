@@ -4,7 +4,7 @@
 There's seems to be a big hole in my Scala toolbox - Implicits.
 I like to make everything explicit.  I like code that you can reverse
 engineer easily.  I don't like hunting all over a code base to figure
-out what the context in which a piece of code is executing.  For that 
+out the context in which a piece of code is executing.  For that 
 reason, I have tended not to use Scala implicit parameters and conversions.
 
 After viewing [Martin Odersky's keynote talk](https://www.youtube.com/watch?v=Oij5V7LQJsA&t=190s) at
