@@ -1,6 +1,20 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-## My evolution as a FP Scala Developer \[2017-07-02\]:
+## Scala Implicits \[2017-08-01\]:
+There's seems to be a big hole in my Scala toolbox - Implicits.
+I like to make everything explicit.  I like code that you can reverse
+engineer easily.  I don't like hunting all over a code base to figure
+out what the context in which a piece of code is executing.  For that 
+reason, I have tended not to use Scala implicit parameters and conversions.
+
+After viewing [Martin Odersky's keynote talk](https://www.youtube.com/watch?v=Oij5V7LQJsA&t=190s) at
+Scala Days Chicago 2017, I realize that he has many of my same concerns.  I need to
+try to understand implicit parameters/conversions because that is an important direction
+the language is taking.  One good argument he makes is that the Reader Monad is "too powerful"
+for just the purpose of defining a context.  Implicit techniques are not only much simpler,
+they come with a substantially less computational price. 
+
+## My evolution so far as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
