@@ -8,11 +8,11 @@ out the context in which a piece of code is executing.  For that
 reason, I have tended not to use Scala implicit parameters and conversions.
 
 After viewing [Martin Odersky's keynote talk](https://www.youtube.com/watch?v=Oij5V7LQJsA&t=190s) at
-Scala Days Chicago 2017, I realize that he has many of my same concerns.  I need to
+Scala Days Chicago 2017, I realize that he has many of the same concerns.  I need to
 try to understand implicit parameters/conversions because that is an important direction
 the language is taking.  One good argument he makes is that the Reader Monad is "too powerful"
 for just the purpose of defining a context.  Implicit techniques are not only much simpler,
-they come with a substantially less computational price. 
+they come with a substantially less computational price.  Supplying context should not require sequencing.
 
 ## My evolution so far as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
@@ -49,9 +49,8 @@ helpful to me.
 After reading some of the Functional Programming academic papers, I decided I needed a good FP tutorial.
 For the past year or so, I have been working my way through the book 
 [Functional Programming
-in Scala](https://www.manning.com/books/functional-programming-in-scala) by
-Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming Language.  You can follow my
-progress working through this book 
+in Scala](https://www.manning.com/books/functional-programming-in-scala) by 
+Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming Language.  You can follow my progress working through this book
 [here](https://github.com/grscheller/scheller-linux-archive/tree/master/fpinscala).
 
 At this point, I am best described as a functional programming enthusiast/hobbyist. 
