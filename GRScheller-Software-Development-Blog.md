@@ -9,8 +9,8 @@ I find 41 errors in the HTML rendered by pandoc and 20 errors in the HTML genera
 firefox from the command line, both pandoc and GitHub renderings spew forth JavaScript errors.  Not just for
 my markdown, it seems to be universal for all GitHub rendered markdown.
 
-Finding errors is the big ball of mud that HTML has become is not surprising.  What I find jaw dropping
-is the lack of information on the Web regarding the existence of these types of errors.
+Finding errors in the big-ball-of-mud that HTML has become is not surprising.  What I find jaw dropping
+is the lack of information and/or interest on the Web regarding the existence of these types of errors.
 
 ## Scala Implicits \[2017-08-01\]:
 There's seems to be a big hole in my Scala toolbox - Implicits.
