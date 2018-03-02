@@ -8,7 +8,7 @@ I am designing to be most frustrating.  My experience has been to get something 
 simple working, even if it just a "Hello World" boilerplate program, and rapid prototype
 functionality into it.  I am also good at taking a "Big Ball of Mud" production system and,
 like a bomb disposal expert, carefully refactor it to something actually aesthetically
-beautiful.  The concept of developing laws for an software design before it is even
+beautiful.  The concept of developing laws for a software design before it is even
 implemented, and then letting these laws guide the implementation, is something I will need to get 
 much better at doing.
 
