@@ -1,6 +1,18 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-## Markdown rendering errors \[2017-11-08]\]:
+## Slowed up on Function Programming in Scala \[2018-03-01\]:
+I having trouble in chapter 9, Parser Combinators in [Functional Programming in
+Scala](https://www.manning.com/books/functional-programming-in-scala).  The concept of
+parsers is not the problem.  It is not having a partial working implementation of the library
+I am designing to be most frustrating.  My experience has been to get something real
+simple working, even if it just a "Hello World" boilerplate program, and rapid prototype
+functionality into it.  I am also good at taking a "Big Ball of Mud" production system and,
+like a bomb disposal expert, carefully refactor it to something actually aesthetically
+beautiful.  The concept of developing laws for an software design before it is even
+implemented, and then letting these laws guide the implementation, is something I will need to get 
+much better at doing.
+
+## Markdown rendering errors \[2017-11-08\]:
 I noticed that both pandoc and GitHub render markdown documents with errors.  Consider my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
 file.  When I validate the HTML via the
