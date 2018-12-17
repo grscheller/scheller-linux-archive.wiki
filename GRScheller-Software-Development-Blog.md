@@ -34,7 +34,7 @@ C can produce freestanding software that can run on the "bare metal," i.e. embed
 hacks, this can't be done for C++, Rust, Haskell, and other general purpose languages.  When used idiomatically,
 these languages have abstractions which require OS infrastructure to implement.
 
-Standard like POSIX and X/Open are very mature and make porting source code across architectures and OS's not
+Standards like POSIX and X/Open are very mature and make porting source code across architectures and OS's not
 only possible, but cost effective.  These standards also serve to make C, and to a lesser extent C++, very hard
 to change.
 
