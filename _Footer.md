@@ -1,2 +1,2 @@
-All material in scheller-linux-archive Wiki, not Copyrighted by others, I release to the public domain.<br>
+All material in scheller-linux-archive wiki, not Copyrighted by others, I release to the public domain.<br>
 Geoffrey Scheller - geoffrey@scheller.com
