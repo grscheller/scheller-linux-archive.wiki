@@ -1,5 +1,63 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
+## C and C++ really are different languages \[2018-12-16\]:
+In one of my
+[scheller-linux-archives](https://github.com/grscheller/scheller-linux-archive)
+GIT repo's README.md files, I recently waxed poetic on a related topic C and C++ as
+"systems languages."  I thought this blog might be a better place for this material.
+The material inspired me to write the previous post.
+
+C and C++ are best thought of as different languages.  The syntax of C++ is
+"more or less" a super set of C.  Both can be used to write anything from
+device drivers to GUI software, but C has some natural advantages
+over C++ as a "low level language" for Linux.
+
+First, C was originally designed as a sort of macro-assembly language whose syntax
+was designed not only to map onto the assembly languages of the day, but also to be easy
+for a compiler to parse.  This led to the syntax which was chosen.
+
+Also, C is the standard defacto ABI for Linux/POSIX/UNIX.  Before UNIX, the ABI (Application Binary Interface)
+used to call into an operating system was the hardware's assembly language.  To port an operating system to
+another hardware architecture meant basically rewriting it from the ground up.  With C, once you remapped it
+onto the new assembly language, much of what was previously developed could be reused.
+
+The reason C is so natural, is that except for isolated uses of assembly code, Unix kernels and device drivers
+are written in C.
+
+Different implementations of C++ are usually binary incompatible.  By using 'extern "C" { ... }' directives,
+or foreign function interfaces in other languages, the C ABI becomes the lingua franca that glues code
+together.  This allows user code to easily communicate with the kernel, which is written in C.  Also the
+kernel can easily communicate with device drivers, also written in C.
+
+As system languages, C & C++ rely heavily on OS resources to do their work.  With the right compiler options,
+C can produce freestanding software that can run on the "bare metal," i.e. embedded software.  Without ugly
+hacks, this can't be done for C++, Rust, Haskell, and other general purpose languages.  When used idiomatically,
+these languages have abstractions which require OS infrastructure to implement.
+
+Standard like POSIX and X/Open are very mature and make porting source code across architectures and OS's not
+only possible, but cost effective.  These standards also serve to make C, and to a lesser extent C++, very hard
+to change.
+
+With 50 years hindsight, could a better low level language be developed?  Most certainly.  Will a better, safer,
+language ever come along and replace C?  Probably not in our lifetimes because C is good enough and the price to
+replace it too high. 
+
+## Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
+I have always admired W. Richard Steven's books on Unix System
+programming.  Back in the early to mid 1990's, I thought someday
+I would work my way through them.  Well, I have finally gotten around
+to it, in 2018.
+
+Wanting to see what the C++ community was up to, I read
+Bjarne Stroustrup's "A Tour of C++" Second Edition.  I thought
+that perhaps more recent versions of C++ would make for a better,
+safer systems language than is ANSI-C.
+
+Before starting such an endeavor,  I thought I'd best to learn what
+it is I am trying to replace.  Thanks to the maturity and stability
+of the POSIX and X/Open standards, Steven's books are as relevant
+today as they were back in the 1990's.
+
 ## Slowed up on Function Programming in Scala \[2018-03-01\]:
 I having trouble in chapter 9, Parser Combinators in [Functional Programming in
 Scala](https://www.manning.com/books/functional-programming-in-scala).  The concept of
