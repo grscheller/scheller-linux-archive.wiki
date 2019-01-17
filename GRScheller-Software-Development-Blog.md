@@ -1,6 +1,32 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-## C and C++ really are different languages \[2018-12-16\]:
+### Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
+I have always admired W. Richard Stevens' books on Unix System
+programming.  Back in the mid 1990's, I thought someday I would
+work my way through them.  Well, I have finally gotten around to
+it, last month in 2018.  Thanks to POSIX standards, Stevens' books are as
+relevant today as they were back then.
+
+The book being used are this project is his
+"Advanced Programming in the UNIX Environment" 3rd edition.
+The book has a website with source code,
+[APUE](http://apuebook.com/), but the version I am developing has a more
+robust GNU Make based build.
+
+My
+[APUE](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/C/APUE)
+project is actually two projects.  One is just working
+through the chapters of the APUE book.  The other is more interesting.
+I am creating an implementation of Stevens' UNIX System Programming API.
+* API implementation: libapue.a and apue.h
+* GNU Make build as an initial template for future projects
+
+Currently I only have access to Linux based systems, but I hope to
+eventually adapt to and test on other Unix like OS's.  Perhaps when completed
+and more thoroughly cross platform tested, I will spin this implementation of Stevens' API
+as its own repository.
+
+### C and C++ really are different languages \[2018-12-16\]:
 In one of my
 [scheller-linux-archives](https://github.com/grscheller/scheller-linux-archive)
 GIT repo's README.md files, I recently waxed poetic on a related topic C and C++ as
@@ -26,7 +52,7 @@ are written in C.
 
 Different implementations of C++ are usually binary incompatible.  By using 'extern "C" { ... }' directives,
 or foreign function interfaces in other languages, the C ABI becomes the lingua franca that glues code
-together.  This allows user code to easily communicate with the kernel, which is written in C.  Also the
+together.  This allows user code to easily communicate with the kernel, which is written in C.  Also, the
 kernel can easily communicate with device drivers, also written in C.
 
 As system languages, C & C++ rely heavily on OS resources to do their work.  With the right compiler options,
@@ -42,7 +68,7 @@ With 50 years hindsight, could a better low level language be developed?  Most c
 language ever come along and replace C?  Probably not in our lifetimes because C is good enough and the price to
 replace it too high. 
 
-## Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
+### Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
 I have always admired W. Richard Steven's books on Unix System
 programming.  Back in the early to mid 1990's, I thought someday
 I would work my way through them.  Well, I have finally gotten around
@@ -58,7 +84,7 @@ it is I am trying to replace.  Thanks to the maturity and stability
 of the POSIX and X/Open standards, Steven's books are as relevant
 today as they were back in the 1990's.
 
-## Slowed up on Function Programming in Scala \[2018-03-01\]:
+### Slowed up on Function Programming in Scala \[2018-03-01\]:
 I having trouble in chapter 9, Parser Combinators in [Functional Programming in
 Scala](https://www.manning.com/books/functional-programming-in-scala).  The concept of
 parsers is not the problem.  It is not having a partial working implementation of the library
@@ -70,7 +96,7 @@ beautiful.  The concept of developing laws for a software design before it is ev
 implemented, and then letting these laws guide the implementation, is something I will need to get 
 much better at doing.
 
-## Markdown rendering errors \[2017-11-08\]:
+### Markdown rendering errors \[2017-11-08\]:
 I noticed that both pandoc and GitHub render markdown documents with errors.  Consider my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
 file.  When I validate the HTML via the
@@ -83,7 +109,7 @@ Finding errors in the big-ball-of-mud that HTML has become is not really that su
 jaw dropping is the lack of information and/or interest on the Web regarding the existence of these types of
 errors.
 
-## Scala Implicits \[2017-08-01\]:
+### Scala Implicits \[2017-08-01\]:
 There's seems to be a big hole in my Scala toolbox - Implicits.
 I like to make everything explicit.  I like code that you can reverse
 engineer easily.  I don't like hunting all over a code base to figure
@@ -110,7 +136,7 @@ they come with a substantially less computational price.  Supplying context shou
 Currently, I am somewhere between steps 6 and 7.  I might go back and try Haskell
 again to help me tackle step 8.
 
-## My Scala programmer background \[2017-07-02\]:
+### My Scala programmer background \[2017-07-02\]:
 I don't come from a Java OOP background.  Python run-time OOP allowed me to finally
 understand C++ style compile-time OOP.  Professionally I have been able to apply these OOP skills to write
 very OOP MATLAB GUI programs, but my experience has been primarily in imperative non-OOP scientific applications programmer for the Department of Defense.
