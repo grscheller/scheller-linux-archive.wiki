@@ -1,30 +1,23 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
 ### Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
-I have always admired W. Richard Stevens' books on Unix System
-programming.  Back in the mid 1990's, I thought someday I would
-work my way through them.  Well, I have finally gotten around to
-it, last month in 2018.  Thanks to POSIX standards, Stevens' books are as
-relevant today as they were back then.
+I am making progress working my way through
+"Advanced Programming in the UNIX Environment" 3rd edition by W. Richard Stevens.
+The book has a website
+[APUE](http://apuebook.com/) with source code, but the version I am developing on GitHub
+has a more robust GNU Make based build.
 
-The book being used are this project is his
-"Advanced Programming in the UNIX Environment" 3rd edition.
-The book has a website with source code,
-[APUE](http://apuebook.com/), but the version I am developing has a more
-robust GNU Make based build.
-
-My
-[APUE](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/C/APUE)
-project is actually two projects.  One is just working
+[My APUE project](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/C/APUE)
+is actually two projects.  One is just working
 through the chapters of the APUE book.  The other is more interesting.
 I am creating an implementation of Stevens' UNIX System Programming API.
 * API implementation: libapue.a and apue.h
 * GNU Make build as an initial template for future projects
 
 Currently I only have access to Linux based systems, but I hope to
-eventually adapt to and test on other Unix like OS's.  Perhaps when completed
-and more thoroughly cross platform tested, I will spin this implementation of Stevens' API
-as its own repository.
+eventually adapt to and test on other Unix like OS's.  Perhaps when completed,
+and more thoroughly cross platform tested, I will spin off just this implementation and
+build as its own GitHub repository.
 
 ### C and C++ really are different languages \[2018-12-16\]:
 In one of my
@@ -123,7 +116,7 @@ the language is taking.  One good argument he makes is that the Reader Monad is 
 for just the purpose of defining a context.  Implicit techniques are not only much simpler,
 they come with a substantially less computational price.  Supplying context should not require sequencing.
 
-## My evolution so far as a FP Scala Developer \[2017-07-02\]:
+### My evolution so far as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
