@@ -6,9 +6,8 @@ On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick 
 macros used with the sysconf, pathconf, and confstr library functions.
 
 The POSIX standard calls for `_PC_*`, `_SC_*`, and `_SC_*` to be defined as C preprocessor macros.
-GNU/Linux implements them as enumerations, but then turns around and defines the macros to be the
-enumeration symbols.
-
+GNU/Linux implements them as enumerations, but then turns around and defines macros with the exact
+same names and values as the enumeration symbols.
 ```
    enum
      {
@@ -18,12 +17,13 @@ enumeration symbols.
    #define _PC_MAX_CANON           _PC_MAX_CANON
        _PC_MAX_INPUT,
    #define _PC_MAX_INPUT           _PC_MAX_INPUT
-   ...
-   _SC_THREAD_ROBUST_PRIO_PROTECT
+   .
+   .
+   .
+       _SC_THREAD_ROBUST_PRIO_PROTECT
    #define _SC_THREAD_ROBUST_PRIO_PROTECT  _SC_THREAD_ROBUST_PRIO_PROTECT
      };
 ```
-
 Kinda silly, the sole purpose of these macros are just to meet the letter of the POSIX standard.  I can think
 of no other purpose they could serve.
 
