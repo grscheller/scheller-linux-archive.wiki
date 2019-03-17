@@ -1,7 +1,7 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
 ### In the name of POSIX compliance \[2019-03-17\]:
-On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h to define the
+On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h, to define the
 `_SC_*`, `_PC_*`, and `_SC_*`
 macros used with the sysconf, pathconf, and confstr library functions.
 
