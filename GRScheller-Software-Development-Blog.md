@@ -1,5 +1,42 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
+### In the name of POSIX compliance \[2019-03-17\]:
+On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h to define the
+`_SC_*`, `_PC_*`, and `_SC_*`
+macros used with the sysconf, pathconf, and confstr library functions.
+
+The POSIX standard calls for `_PC_*`, `_SC_*`, and `_SC_*` to be defined as C preprocessor macros.
+GNU/Linux implements them as enumerations, but then turns around and defines the macros to be the
+enumeration symbols.
+
+```
+   enum
+     {
+       _PC_LINK_MAX,
+   #define _PC_LINK_MAX            _PC_LINK_MAX
+       _PC_MAX_CANON,
+   #define _PC_MAX_CANON           _PC_MAX_CANON
+       _PC_MAX_INPUT,
+   #define _PC_MAX_INPUT           _PC_MAX_INPUT
+   ...
+   _SC_THREAD_ROBUST_PRIO_PROTECT
+   #define _SC_THREAD_ROBUST_PRIO_PROTECT  _SC_THREAD_ROBUST_PRIO_PROTECT
+     };
+```
+
+Kinda silly, the sole purpose of these macros are just to meet the letter of the POSIX standard.  I can think
+of no other purpose they could serve.
+
+In my own code I would have used different symbols for the enumerations, perhaps lowercase.  I understand
+GNU not wanting to pollute the global namespace.
+
+A comment should have been added to this header file explaining what was being done.  Better yet, POSIX
+should be amended to allow for these names to be implemented as enumerations.
+
+I hate having to simultaneously program in more than one language at a time.  The less one has to use
+the C preprocessor the better.  Hopefully real modules will be coming to C sometime soon; its been 40 years 
+too late.  At least in C++ enumerations are typed.  C needs better type safety.
+
 ### Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
 I am making progress working my way through
 "Advanced Programming in the UNIX Environment" 3rd edition by W. Richard Stevens.
