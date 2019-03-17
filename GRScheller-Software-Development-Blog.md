@@ -17,11 +17,11 @@ same names and values as the enumeration symbols.
    #define _PC_MAX_CANON           _PC_MAX_CANON
        _PC_MAX_INPUT,
    #define _PC_MAX_INPUT           _PC_MAX_INPUT
-   .
-   .
-   .
-       _SC_THREAD_ROBUST_PRIO_PROTECT
-   #define _SC_THREAD_ROBUST_PRIO_PROTECT  _SC_THREAD_ROBUST_PRIO_PROTECT
+        .
+        .
+        .
+       _PC_2_SYMLINKS
+   #define _PC_2_SYMLINKS          _PC_2_SYMLINKS
      };
 ```
 Kinda silly, the sole purpose of these macros are just to meet the letter of the POSIX standard.  I can think
