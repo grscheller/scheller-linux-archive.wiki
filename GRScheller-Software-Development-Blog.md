@@ -1,6 +1,6 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-### Does MS go out of its way to keep end users ignorant? \[2019-03-23\]:
+### Does MS want ignorant end users? \[2019-03-23\]:
 Over the last 3 weeks I lost several days of effort getting an NVIDIA CUDA
 environment implemented on Windows 10 using Anaconda Python and the NVIDIA
 CUDA development kit.  The OEM laptop had a NVIDIA Quadro M620 secondary
@@ -10,7 +10,7 @@ gaming purposes, which "should" be CUDA compatible.
 This installation would have only taken me an hour or two if Microsoft
 didn't hid Windows Device Manager on me!  Installation went fine, apart
 from having to install NVIDIA's Visual Studio components to prevent it
-form failing.  Also, clickwar
+form failing.
 
 When I ran a pyTorch python program, it failed to use CUDA.
 
@@ -24,10 +24,10 @@ to list the devices on the PCI bus and their associated device drivers anymore??
 At this point, all MS had to do was leave a Device Manager link right there, for
 me to find, not create a new "Devices App" which stopped me from looking further.
 After 3 weeks of installs not failing but pyTorch not using CUDA, I came across
-the "Device Manager" terminology in some old blog post and, not expecting anything
-to happen, typed Device Manager into the Start Menu.  Lo and behold, good old
-Device Manager launched.  With an "!" point on the icon for the NVIDIA card.
-Drilling down on the icon I discover an error message:
+the "Device Manager" terminology in some 10 year old blog post and, not expecting
+anything to happen, typed Device Manager into the Start Menu.  Lo and behold,
+good old Device Manager launched.  With an "!" point on the icon for the NVIDIA
+card.  Drilling down on the icon I discover an error message:
 ```
    Windows cannot verify the digital signature for the drivers
    required for this device. A recent hardware or software change
@@ -35,17 +35,17 @@ Drilling down on the icon I discover an error message:
    or that might be malicious software from an unknown source. (Code 52)
 ```
 Some web searching on this terminology and "Code 52" identified the problem,
-Windows was "blacklisting" the NVIDIA drivers I installed via Secure Boot.
+Windows was using Secure Boot to "blacklist" the NVIDIA drivers I installed.
 
 After going into the UEFI and turning off Secure Boot, pyTorch worked flawlessly
 with CUDA.
 
 Windows Device Manager still exists and provides useful functionality, but is totally
 disconnected from any GUI/App/Tool which a naive user will stumble upon.  This says
-to me that this company does not give a rat's arse about any user curious about more
-deeply learning and leveraging this operating system.  This stinks of the same
-"at all costs protect end-users from themselves" mentality that hides the
-terminal emulator from the Linux Desktop.
+to me that this company does not give a rat's arse about any curious end user
+wanting a deeper understanding of, and ability to leverage, this operating system.
+This stinks of the same "at all costs protect end-users from themselves" mentality
+that hides the terminal emulator from the Linux Desktop user.
 
 ### In the name of POSIX compliance \[2019-03-17\]:
 On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h, to define the
