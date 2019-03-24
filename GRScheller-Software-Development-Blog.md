@@ -42,10 +42,10 @@ with CUDA.
 
 Windows Device Manager still exists and provides useful functionality, but is totally
 disconnected from any GUI/App/Tool which a naive user will stumble upon.  This says
-to me that this company does not give a rat's arse about any curious end user
-wanting a deeper understanding of, and ability to leverage, this operating system.
+to me that Microsoft does not give a rat's arse about the curious end user
+wanting a deeper understanding of, and ability to leverage, their operating system.
 This stinks of the same "at all costs protect end-users from themselves" mentality
-that hides the terminal emulator from the Linux Desktop user.
+that initially hides the terminal emulator from Linux Desktop users.
 
 ### In the name of POSIX compliance \[2019-03-17\]:
 On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h, to define the
