@@ -8,9 +8,9 @@ video card (one not physically hooked up to the display), primarily for
 gaming purposes, which "should" be CUDA compatible.
 
 This installation would have only taken me an hour or two if Microsoft
-didn't hid Windows Device Manager on me!  Installation went fine, apart
-from having to install NVIDIA's Visual Studio components to prevent it
-form failing.
+didn't hide Windows Device Manager on me!  Installation went fine, apart
+from having to install NVIDIA's Visual Studio components to keep the
+installation program happy and prevent it from failing on me.
 
 When I ran a pyTorch python program, it failed to use CUDA.
 
