@@ -1,5 +1,52 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
+### Does MS go out of its way to keep end users ignorant? \[2019-03-23\]:
+Over the last 3 weeks I lost several days of effort getting an NVIDIA CUDA
+environment implemented on Windows 10 using Anaconda Python and the NVIDIA
+CUDA development kit.  The OEM laptop had a NVIDIA Quadro M620 secondary
+video card (one not physically hooked up to the display), primarily for
+gaming purposes, which "should" be CUDA compatible.
+
+This installation would have only taken me an hour or two if Microsoft
+didn't hid Windows Device Manager on me!  Installation went fine, apart
+from having to install NVIDIA's Visual Studio components to prevent it
+form failing.  Also, clickwar
+
+When I ran a pyTorch python program, it failed to use CUDA.
+
+So, went to open Control Panel, Control Panel program not on start menu.
+Something called Settings "App."  OK, cell phone terminology.  Opened
+this and selected Devices.  I assumed this was what Device Manager had become,
+like how Windows 3.11 Program Manager evolved into the Taskbar and Windows 3.11
+File Manager evolved into Windows Explorer.  Bad assumption.  There was no way
+to list the devices on the PCI bus and their associated device drivers anymore???
+
+At this point, all MS had to do was leave a Device Manager link right there, for
+me to find, not create a new "Devices App" which stopped me from looking further.
+After 3 weeks of installs not failing but pyTorch not using CUDA, I came across
+the "Device Manager" terminology in some old blog post and, not expecting anything
+to happen, typed Device Manager into the Start Menu.  Lo and behold, good old
+Device Manager launched.  With an "!" point on the icon for the NVIDIA card.
+Drilling down on the icon I discover an error message:
+```
+   Windows cannot verify the digital signature for the drivers
+   required for this device. A recent hardware or software change
+   might have installed a file that is signed incorrectly or damaged,
+   or that might be malicious software from an unknown source. (Code 52)
+```
+Some web searching on this terminology and "Code 52" identified the problem,
+Windows was "blacklisting" the NVIDIA drivers I installed via Secure Boot.
+
+After going into the UEFI and turning off Secure Boot, pyTorch worked flawlessly
+with CUDA.
+
+Windows Device Manager still exists and provides useful functionality, but is totally
+disconnected from any GUI/App/Tool which a naive user will stumble upon.  This says
+to me that this company does not give a rat's arse about any user curious about more
+deeply learning and leveraging this operating system.  This stinks of the same
+"at all costs protect end-users from themselves" mentality that hides the
+terminal emulator from the Linux Desktop.
+
 ### In the name of POSIX compliance \[2019-03-17\]:
 On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h, to define the
 `_SC_*`, `_PC_*`, and `_SC_*`
@@ -51,52 +98,61 @@ I am creating an implementation of Stevens' UNIX System Programming API.
 * API implementation: libapue.a and apue.h
 * GNU Make build as an initial template for future projects
 
-Currently I only have access to Linux based systems, but I hope to
-eventually adapt to and test on other Unix like OS's.  Perhaps when completed,
-and more thoroughly cross platform tested, I will spin off just this implementation and
-build as its own GitHub repository.
+Currently I only have access to Linux based systems, but eventually wish
+to adapt to and test on other Unix like OS's.  Perhaps when completed
+and more thoroughly cross platform tested, I will spin off just this
+implementation and build as its own GitHub repository.
 
 ### C and C++ really are different languages \[2018-12-16\]:
 In one of my
 [scheller-linux-archives](https://github.com/grscheller/scheller-linux-archive)
-GIT repo's README.md files, I recently waxed poetic on a related topic C and C++ as
-"systems languages."  I thought this blog might be a better place for this material.
-The material inspired me to write the previous post.
+GIT repo's README.md files, I recently waxed poetic on the related topic of C and C++
+as "systems languages."  I thought this blog might be a better place for this material.
 
 C and C++ are best thought of as different languages.  The syntax of C++ is
-"more or less" a super set of C.  Both can be used to write anything from
-device drivers to GUI software, but C has some natural advantages
-over C++ as a "low level language" for Linux.
+"more or less" a superset of C.  Both can be used to write anything from
+device drivers to GUI software, but C has some natural advantages over C++
+as a "low level language" for Linux.
 
-First, C was originally designed as a sort of macro-assembly language whose syntax
-was designed not only to map onto the assembly languages of the day, but also to be easy
-for a compiler to parse.  This led to the syntax which was chosen.
+First, C and its predecessor B, a simplified BCLP, whose syntax were implemented
+using the DEC PDP-7 and PDP-11 assembly languages, mapped well upon the assembly
+languages of the day.  C becoming popular, kept future assembly languages compatible
+to it.  Also, C syntax was designed for easy parsing by the compiler.  This led to
+the syntax which arose.
 
-Also, C is the standard defacto ABI for Linux/POSIX/UNIX.  Before UNIX, the ABI (Application Binary Interface)
-used to call into an operating system was the hardware's assembly language.  To port an operating system to
-another hardware architecture meant basically rewriting it from the ground up.  With C, once you remapped it
-onto the new assembly language, much of what was previously developed could be reused.
+Also, C is the standard defacto ABI for Linux/POSIX/UNIX.  Before UNIX, the ABI
+(Application Binary Interface)used to call into an operating system was the
+hardware's assembly language.  To port an operating system to another hardware
+architecture meant basically rewriting it from the ground up.  With C, once you
+remapped it onto the new assembly language, much of what was previously developed
+could be reused.
 
-The reason C is so natural, is that except for isolated uses of assembly code, Unix kernels and device drivers
-are written in C.
+Thus the reason C is so natural as a systems language for Unix, is that, except
+for the isolated uses of assembly code, Unix kernels and device drivers are
+written in C.
 
-Different implementations of C++ are usually binary incompatible.  By using 'extern "C" { ... }' directives,
-or foreign function interfaces in other languages, the C ABI becomes the lingua franca that glues code
-together.  This allows user code to easily communicate with the kernel, which is written in C.  Also, the
-kernel can easily communicate with device drivers, also written in C.
+Different implementations of C++ are usually binary incompatible.  By using
+'extern "C" { ... }' directives, or foreign function interfaces in other languages,
+the C ABI becomes the lingua franca that glues code together.  This allows user code
+to easily communicate with the kernel, which is written in C.  Also, the kernel
+can easily communicate with device drivers, also written in C.
 
-As system languages, C & C++ rely heavily on OS resources to do their work.  With the right compiler options,
-C can produce freestanding software that can run on the "bare metal," i.e. embedded software.  Without ugly
-hacks, this can't be done for C++, Rust, Haskell, and other general purpose languages.  When used idiomatically,
-these languages have abstractions which require OS infrastructure to implement.
+As system languages, C & C++ rely heavily on OS resources to do their work.
+With the right compiler options, C can produce freestanding software that
+can run on the "bare metal," i.e. embedded software.  Without ugly hacks,
+this can't be done for C++, Rust, Haskell, and other general purpose languages.
+When used idiomatically, these languages have abstractions which require OS
+infrastructure to implement.
 
-Standards like POSIX and X/Open are very mature and make porting source code across architectures and OS's not
-only possible, but cost effective.  These standards also serve to make C, and to a lesser extent C++, very hard
+Standards like POSIX and X/Open are very mature and make porting source code
+across architectures and OS's not only possible, but cost effective.
+These standards also serve to make C, and to a lesser extent C++, very hard
 to change.
 
-With 50 years hindsight, could a better low level language be developed?  Most certainly.  Will a better, safer,
-language ever come along and replace C?  Probably not in our lifetimes because C is good enough and the price to
-replace it too high. 
+With 50 years hindsight, could a better low level language be developed?
+Most certainly.  Will a better, safer, language ever come along and replace C?
+Probably not in our lifetimes.  C is good enough and the price to replace it
+too high. 
 
 ### Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
 I have always admired W. Richard Steven's books on Unix System
@@ -127,17 +183,18 @@ implemented, and then letting these laws guide the implementation, is something 
 much better at doing.
 
 ### Markdown rendering errors \[2017-11-08\]:
-I noticed that both pandoc and GitHub render markdown documents with errors.  Consider my GitHub repo's
+I noticed that both pandoc and GitHub render markdown documents with errors.  Consider
+my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
 file.  When I validate the HTML via the
 [W3C Markup Validation Service](https://validator.w3.org/),
-I find 41 errors in the HTML rendered by pandoc and 20 errors in the HTML generated by GitHub.  If you run
-firefox from the command line, both pandoc and GitHub renderings spew forth JavaScript errors.  Not just for
-my markdown, it seems to be universal for all GitHub rendered markdown.
+I find 41 errors in the HTML rendered by pandoc and 20 errors in the HTML generated by GitHub.
+If you run Firefox from the command line, both pandoc and GitHub renderings spew forth JavaScript
+errors.  Not just for my markdown, it seems to be universal for all GitHub rendered markdown.
 
-Finding errors in the big-ball-of-mud that HTML has become is not really that surprising.  What I find utterly
-jaw dropping is the lack of information and/or interest on the Web regarding the existence of these types of
-errors.
+Finding errors in the big-ball-of-mud that HTML has become is not really that surprising.
+What I find utterly jaw dropping is the lack of information and/or interest on the Web
+regarding the existence of these types of errors.
 
 ### Scala Implicits \[2017-08-01\]:
 There's seems to be a big hole in my Scala toolbox - Implicits.
