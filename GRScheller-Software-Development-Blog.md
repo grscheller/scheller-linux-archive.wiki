@@ -15,19 +15,19 @@ installation program happy.
 When I ran a pyTorch python program, it failed to use CUDA.
 
 So, went to open Control Panel, Control Panel program not on start menu.
-Something called Settings "App."  OK, cell phone terminology.  Opened
+Something called "Settings App."  OK, cell phone terminology.  Opened
 this and selected Devices.  I assumed this was what Device Manager had become,
 like how Windows 3.11 Program Manager evolved into the Taskbar and Windows 3.11
 File Manager evolved into Windows Explorer.  Bad assumption.  There was no way
 to list the devices on the PCI bus and their associated device drivers anymore???
 
 At this point, all MS had to do was leave a Device Manager link right there, for
-me to find, not create a new "Devices App" which stopped me from looking further.
-After 3 weeks of installs not failing but pyTorch not using CUDA, I came across
-the "Device Manager" terminology in some 10 year old blog post and, not expecting
-anything to happen, typed Device Manager into the Start Menu.  Lo and behold,
-good old Device Manager launched.  With an "!" point on the icon for the NVIDIA
-card.  Drilling down on the icon I discover an error message:
+me to find, not create not create something called "Settings App" which stopped me
+from looking further.  After 3 weeks of installs not failing but pyTorch not
+using CUDA, I came across the "Device Manager" terminology in some 10 year old blog
+post and, not expecting anything to happen, typed Device Manager into the Start Menu.
+Lo and behold, good old Device Manager launched.  With an "!" point on the icon for
+the NVIDIA card.  Drilling down on the icon I discover an error message:
 ```
    Windows cannot verify the digital signature for the drivers
    required for this device. A recent hardware or software change
