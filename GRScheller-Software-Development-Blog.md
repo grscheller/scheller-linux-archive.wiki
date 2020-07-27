@@ -1,6 +1,13 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-### Does MS want ignorant end users? \[2019-03-23\]:
+## Split off envConf from scheller-linux-archive \[2020-07-01\]:
+I thought the envConf sub-project was sufficiently mature to be
+split into its own GIT repo named
+[scheller-environment-configuration](https://github.com/grscheller/scheller-environment-config).
+This project consistes of a common set of configuration files and shell startup scripts
+that I use for all my sufficiently POSIX like environments.
+
+## Does Microsoft want ignorant end users? \[2019-03-23\]:
 Over the last 3 weeks I lost several days of effort getting an NVIDIA CUDA
 environment implemented on Windows 10 using Anaconda Python and the NVIDIA
 CUDA development kit.  The OEM laptop had a NVIDIA Quadro M620 secondary
@@ -45,9 +52,10 @@ disconnected from any GUI/App/Tool which a naive user will stumble upon.  This s
 to me that Microsoft does not give a rat's arse about the curious end user
 wanting a deeper understanding of, and ability to leverage, their operating system.
 This stinks of the same "at all costs protect end-users from themselves" mentality
-that initially hides the terminal emulator from Linux Desktop users.
+that we see on Linux desktops where the terminal emulator is very difficult for the
+end-users to find.
 
-### In the name of POSIX compliance \[2019-03-17\]:
+## In the name of POSIX compliance \[2019-03-17\]:
 On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h, to define the
 `_SC_*`, `_PC_*`, and `_SC_*`
 macros used with the sysconf, pathconf, and confstr library functions.
@@ -84,7 +92,7 @@ I hate having to simultaneously program in more than one language at a time.  Th
 the C preprocessor the better.  Hopefully real modules will be coming to C sometime soon; its been 40 years 
 too late.  At least in C++ enumerations are typed.  C needs better type safety.
 
-### Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
+## Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
 I am making progress working my way through
 "Advanced Programming in the UNIX Environment" 3rd edition by W. Richard Stevens.
 The book has a website
@@ -103,7 +111,7 @@ to adapt to and test on other Unix like OS's.  Perhaps when completed
 and more thoroughly cross platform tested, I will spin off just this
 implementation and build as its own GitHub repository.
 
-### C and C++ really are different languages \[2018-12-16\]:
+## C and C++ really are different languages \[2018-12-16\]:
 In one of my
 [scheller-linux-archives](https://github.com/grscheller/scheller-linux-archive)
 GIT repo's README.md files, I recently waxed poetic on the related topic of C and C++
@@ -154,7 +162,7 @@ Most certainly.  Will a better, safer, language ever come along and replace C?
 Probably not in our lifetimes.  C is good enough and the price to replace it
 too high. 
 
-### Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
+## Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
 I have always admired W. Richard Steven's books on Unix System
 programming.  Back in the early to mid 1990's, I thought someday
 I would work my way through them.  Well, I have finally gotten around
@@ -170,7 +178,7 @@ it is I am trying to replace.  Thanks to the maturity and stability
 of the POSIX and X/Open standards, Steven's books are as relevant
 today as they were back in the 1990's.
 
-### Slowed up on Function Programming in Scala \[2018-03-01\]:
+## Slowed up on Function Programming in Scala \[2018-03-01\]:
 I having trouble in chapter 9, Parser Combinators in [Functional Programming in
 Scala](https://www.manning.com/books/functional-programming-in-scala).  The concept of
 parsers is not the problem.  It is not having a partial working implementation of the library
@@ -182,7 +190,7 @@ beautiful.  The concept of developing laws for a software design before it is ev
 implemented, and then letting these laws guide the implementation, is something I will need to get 
 much better at doing.
 
-### Markdown rendering errors \[2017-11-08\]:
+## Markdown rendering errors \[2017-11-08\]:
 I noticed that both pandoc and GitHub render markdown documents with errors.  Consider
 my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
@@ -196,7 +204,7 @@ Finding errors in the big-ball-of-mud that HTML has become is not really that su
 What I find utterly jaw dropping is the lack of information and/or interest on the Web
 regarding the existence of these types of errors.
 
-### Scala Implicits \[2017-08-01\]:
+## Scala Implicits \[2017-08-01\]:
 There's seems to be a big hole in my Scala toolbox - Implicits.
 I like to make everything explicit.  I like code that you can reverse
 engineer easily.  I don't like hunting all over a code base to figure
@@ -210,7 +218,7 @@ the language is taking.  One good argument he makes is that the Reader Monad is 
 for just the purpose of defining a context.  Implicit techniques are not only much simpler,
 they come with a substantially less computational price.  Supplying context should not require sequencing.
 
-### My evolution so far as a FP Scala Developer \[2017-07-02\]:
+## My evolution so far as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
@@ -223,7 +231,7 @@ they come with a substantially less computational price.  Supplying context shou
 Currently, I am somewhere between steps 6 and 7.  I might go back and try Haskell
 again to help me tackle step 8.
 
-### My Scala programmer background \[2017-07-02\]:
+## My Scala programmer background \[2017-07-02\]:
 I don't come from a Java OOP background.  Python run-time OOP allowed me to finally
 understand C++ style compile-time OOP.  Professionally I have been able to apply these OOP skills to write
 very OOP MATLAB GUI programs, but my experience has been primarily in imperative non-OOP scientific applications programmer for the Department of Defense.
@@ -247,6 +255,6 @@ For the past year or so, I have been working my way through the book
 [Functional Programming
 in Scala](https://www.manning.com/books/functional-programming-in-scala) by 
 Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming Language.  You can follow my progress working through this book
-[here](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/grokScala/fpinscala).
+[here](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/Scala/fpinscala).
 
 At this point, I am best described as a functional programming enthusiast/hobbyist. 
