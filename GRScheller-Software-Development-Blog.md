@@ -3,7 +3,7 @@
 ## Split off envConf from scheller-linux-archive \[2020-07-01\]:
 I thought the envConf sub-project was sufficiently mature to be
 split into its own GIT repo named
-[scheller-environment-configuration](https://github.com/grscheller/scheller-environment-config).
+[scheller-environment-config](https://github.com/grscheller/scheller-environment-config).
 This project consistes of a common set of configuration files and shell startup scripts
 that I use for all my sufficiently POSIX like environments.
 
