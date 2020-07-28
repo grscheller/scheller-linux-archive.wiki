@@ -1,12 +1,87 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-## Split off more repos from scheller-linux-archive \[2020-07-28\]:
-Here are my GITHUB Repos:
+# Here are my GITHUB Repos:
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 * [scheller-environment-config](https://github.com/grscheller/scheller-environment-config)
 * [scheller-vim-notes](https://github.com/grscheller/scheller-vim-notes)
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
+
+## My philosophy on shell startup \[2020-07-28\]:
+Traditionally, a UNIX shell sets up an initial shell environment
+when logging into a system via a login shell.  The shell would
+source a file like ~/.profile to establish an initial $PATH and
+export shell variables.  Then it would source a file referenced
+by the environment variable $ENV, typically  ~/.shrc or ~/.shinit,
+to pick up shell functions and aliases.
+
+Aliases and shell functions are not exported to the environment
+but are picked up afresh with each new shell session via
+sourcing config files like ~/.bashrc.  (Actually, shell
+functions can be exported to the environment, but this is not
+typically what is done).  By shell session, I am talking about
+a completely new instance of the shell, not just a subshell.
+
+This worked well until the age of Display Managers.  A Display
+Manager is an X-windows client that logs you directly into your
+X-session.  X-Windows is already running under root and a user
+owned Session Manager sets up the Desktop Environment.  From this
+environment, client programs, including terminal emulators,
+can be launched.  The user is "logged" into the X-Session, __not__
+a login shell.  As a result, .profile does not get sourced.
+
+Why not just use .bashrc to configure an initial Bash environment?
+The problem is is that .bashrc will force __every__ bash
+shell to the __exact same__ configuration, not just the first
+initial shell in a terminal window.
+
+When I first started using AT&T System V UNIX, I
+would login at a real terminal, sometimes connected directly
+to computer, other times through a network terminal server,
+and, after logging in, be in a login shell.
+
+Later I would telnet or dial into the UNIX host via a DOS/Windows
+telnet or hyperterminal PC client.  Again, involking a login
+shell.
+
+I first started using UNIX Desktop Environments via a DOS
+based protected mode PC X-terminal emulator and the Tab Window
+Manager (twm).  Later I used CDE on Solaris 2.6 with an actual
+X-terminal.  An X-terminal was a TCP/IP networked CRT & keyboard
+that ran an embedded X-server without a window manager.  In both
+cases, the BOOTP protocol was used to figured out what UNIX host
+to contact and display back an X-windows "console window" client.
+After logging in with such a "console window," guess what, you
+were in a ksh login shell.  AFTER logging in, you would use the
+startx command to launch a remote Window Manager client to manage
+the remote applications displayed in the local X-Windows server.
+Back then I think the Window Manager doubled as the Session Manager,
+but I could be wrong.
+
+You see the pattern?  Configure your initial environment
+with .profile and used .kshrc to configure
+aliases and functions.  (Back then I only used functions
+in shell scripts and never used aliases at all - I may not 
+have even known about .kshrc)  One file to establish a baseline
+environment for the initial shell invocation, and another to
+configure shell behaviors which stayed consistent across
+all subsquent shell invocations.
+
+So, to correctly configure an initial shell environment, I
+put a hooks in my .rc files to source a file called `.env_init`
+to set up the initial environment if this had not aleady been
+done.  My .profile also sources this file.
+
+Notice that no shell variables get "exported" in my rc files.
+Don't need to unless I wanted programs other than the
+shell to see them.  In that case it would be better to put
+such exports in my surrogate for .profile, `.env_init`.
+
+I see the desktop environment as an extension to the command
+line environment.  I wish my command line and desktop
+environments to complement and interact with each other.
+I use shell environments to help manage my programming
+environments.
 
 ## Split off envConf from scheller-linux-archive \[2020-07-01\]:
 I thought the envConf sub-project was sufficiently mature to be
