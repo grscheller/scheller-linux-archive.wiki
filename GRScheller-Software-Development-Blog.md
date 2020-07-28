@@ -1,5 +1,13 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
+## Split off more repos from scheller-linux-archive \[2020-07-28\]:
+Here are my GITHUB Repos:
+* [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
+* [scheller-environment-config](https://github.com/grscheller/scheller-environment-config)
+* [scheller-vim-notes](https://github.com/grscheller/scheller-vim-notes)
+* [fpinscala](https://github.com/grscheller/fpinscala)
+* [APUE](https://github.com/grscheller/APUE)
+
 ## Split off envConf from scheller-linux-archive \[2020-07-01\]:
 I thought the envConf sub-project was sufficiently mature to be
 split into its own GIT repo named
