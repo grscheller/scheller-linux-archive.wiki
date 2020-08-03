@@ -72,7 +72,7 @@ put a hooks in my .rc files to source a file called `.env_init`
 to set up the initial environment if this had not aleady been
 done.  My .profile also sources this file.
 
-Notice that no shell variables get "exported" in my rc files.
+No shell variables get "exported" in my rc files.
 Don't need to unless I wanted programs other than the
 shell to see them.  In that case it would be better to put
 such exports in my surrogate for .profile, `.env_init`.
