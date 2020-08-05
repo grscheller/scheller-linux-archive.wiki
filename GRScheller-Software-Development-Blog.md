@@ -3,11 +3,11 @@
 # Here are my GITHUB Repos:
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 * [scheller-environment-config](https://github.com/grscheller/scheller-environment-config)
-* [scheller-vim-notes](https://github.com/grscheller/scheller-vim-notes)
+* [intermediate-level-vim-notes](https://github.com/grscheller/intermediate-level-vim-notes)
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
-## My philosophy on shell startup \[2020-07-28\]:
+## Shell startup in historical context\[2020-07-28\]:
 Traditionally, a UNIX shell sets up an initial shell environment
 when logging into a system via a login shell.  The shell would
 source a file like ~/.profile to establish an initial $PATH and
