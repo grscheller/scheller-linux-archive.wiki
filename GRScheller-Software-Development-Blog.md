@@ -7,7 +7,7 @@
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
-baby_steps
+baby\_steps
 
 ## Shell startup in historical context\[2020-07-28\]:
 Traditionally, a UNIX shell sets up an initial shell environment
