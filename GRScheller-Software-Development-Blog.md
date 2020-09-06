@@ -7,7 +7,7 @@
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
-## Shell startup in historical context\[2020-07-28\]:
+### Shell startup in historical context\[2020-07-28\]:
 Traditionally, a UNIX shell sets up an initial shell environment
 when logging into a system via a login shell.  The shell would
 source a file like ~/.profile to establish an initial $PATH and
@@ -55,8 +55,8 @@ After logging in with such a "console window," guess what, you
 were in a ksh login shell.  AFTER logging in, you would use the
 startx command to launch a remote Window Manager client to manage
 the remote applications displayed in the local X-Windows server.
-Back then I think the Window Manager doubled as the Session Manager,
-but I could be wrong.
+Back then I think the Window Manager doubled as the Session
+Manager, but I could be wrong.
 
 You see the pattern?  Configure your initial environment
 with .profile and used .kshrc to configure
@@ -83,41 +83,45 @@ environments to complement and interact with each other.
 I use shell environments to help manage my programming
 environments.
 
-## Split off envConf from scheller-linux-archive \[2020-07-01\]:
+### Split off envConf from scheller-linux-archive \[2020-07-01\]:
 I thought the envConf sub-project was sufficiently mature to be
 split into its own GIT repo named
 [scheller-environment-config](https://github.com/grscheller/scheller-environment-config).
-This project consistes of a common set of configuration files and shell startup scripts
-that I use for all my sufficiently POSIX like environments.
+This project consistes of a common set of configuration files and
+shell startup scripts,that I use for all my sufficiently POSIX like
+environments.
 
-## Does Microsoft want ignorant end users? \[2019-03-23\]:
-Over the last 3 weeks I lost several days of effort getting an NVIDIA CUDA
-environment implemented on Windows 10 using Anaconda Python and the NVIDIA
-CUDA development kit.  The OEM laptop had a NVIDIA Quadro M620 secondary
-video card (one not physically hooked up to the display), primarily for
-gaming purposes, which "should" be CUDA compatible.
+### Does Microsoft want ignorant end users? \[2019-03-23\]:
+Over the last 3 weeks I lost several days of effort getting an
+NVIDIA CUDA environment implemented on Windows 10 using Anaconda
+Python and the NVIDIA CUDA development kit.  The OEM laptop had a
+NVIDIA Quadro M620 secondary video card (one not physically hooked
+up to the display), primarily for gaming purposes, which "should"
+be CUDA compatible.
 
 This installation would have only taken me an hour or two if Microsoft
-didn't hide Windows Device Manager on me!  Installation went fine, apart
-from having to install NVIDIA's Visual Studio components to keep the
-installation program happy.
+didn't hide Windows Device Manager on me!  Installation went fine,
+apart from having to install NVIDIA's Visual Studio components to keep
+the installation program happy.
 
 When I ran a pyTorch python program, it failed to use CUDA.
 
-So, went to open Control Panel, Control Panel program not on start menu.
-Something called "Settings App."  OK, cell phone terminology.  Opened
-this and selected Devices.  I assumed this was what Device Manager had become,
-like how Windows 3.11 Program Manager evolved into the Taskbar and Windows 3.11
-File Manager evolved into Windows Explorer.  Bad assumption.  There was no way
-to list the devices on the PCI bus and their associated device drivers anymore???
+So, went to open Control Panel, Control Panel program not on start
+menu.  Something called "Settings App."  OK, cell phone terminology.
+Opened this and selected Devices.  I assumed this was what Device
+Manager had become, like how Windows 3.11 Program Manager evolved
+into the Taskbar and Windows 3.11 File Manager evolved into Windows
+Explorer.  Bad assumption.  Was there no way to list the devices on
+the PCI bus and their associated device drivers anymore???
 
-At this point, all MS had to do was leave a Device Manager link right there,
-for me to find, not create something called "Settings App" which stopped me
-from looking further.  After 3 weeks of installs not failing but pyTorch not
-using CUDA, I came across the "Device Manager" terminology in some 10 year old blog
-post and, not expecting anything to happen, typed Device Manager into the Start Menu.
-Lo and behold, good old Device Manager launched.  With an "!" point on the icon for
-the NVIDIA card.  Drilling down on the icon I discover an error message:
+At this point, all MS had to do was leave a Device Manager link right
+there, for me to find, not create something called "Settings App" which
+stopped me from looking further.  After 3 weeks of installs not failing
+but pyTorch not using CUDA, I came across the "Device Manager" terminology
+in some 10 year old blog post and, not expecting anything to happen, typed
+Device Manager into the Start Menu.  Lo and behold, good old Device Manager
+launched.  With an "!" point on the icon for the NVIDIA card.  Drilling
+down on the icon I discover an error message:
 ```
    Windows cannot verify the digital signature for the drivers
    required for this device. A recent hardware or software change
@@ -127,25 +131,28 @@ the NVIDIA card.  Drilling down on the icon I discover an error message:
 Some web searching on this terminology and "Code 52" identified the problem,
 Windows was using Secure Boot to "blacklist" the NVIDIA drivers I installed.
 
-After going into the UEFI and turning off Secure Boot, pyTorch worked flawlessly
-with CUDA.
+After going into the UEFI and turning off Secure Boot, pyTorch worked
+flawlessly with CUDA.
 
-Windows Device Manager still exists and provides useful functionality, but is totally
-disconnected from any GUI/App/Tool which a naive user will stumble upon.  This says
-to me that Microsoft does not give a rat's arse about the curious end user
-wanting a deeper understanding of, and ability to leverage, their operating system.
-This stinks of the same "at all costs protect end-users from themselves" mentality
-that we see on Linux desktops where the terminal emulator is very difficult for the
-end-users to find.
+Windows Device Manager still exists and provides useful functionality,
+but is totally disconnected from any GUI/App/Tool which a naive user
+will stumble upon.  This says to me that Microsoft does not give a
+rat's arse about the curious end user wanting a deeper understanding
+of, and ability to leverage, their operating system.  This stinks of
+the same "at all costs protect end-users from themselves" mentality
+that we see in Linux desktops environments where the terminal emulator
+is made very difficult for the end-users to stumble on.
 
-## In the name of POSIX compliance \[2019-03-17\]:
-On GNU/Linux, at least Arch Linux using the GNU glibc library, there is a trick used in /usr/include/bits/confname.h, included by /usr/include/unistd.h, to define the
-`_SC_*`, `_PC_*`, and `_SC_*`
+### In the name of POSIX compliance \[2019-03-17\]:
+On GNU/Linux, at least Arch Linux using the GNU glibc library, there
+is a trick used in /usr/include/bits/confname.h, included by
+/usr/include/unistd.h, to define the `_SC_*`, `_PC_*`, and `_SC_*`
 macros used with the sysconf, pathconf, and confstr library functions.
 
-The POSIX standard calls for `_PC_*`, `_SC_*`, and `_SC_*` to be defined as C preprocessor macros.
-GNU/Linux implements them as enumerations, but then turns around and defines macros with the exact
-same names and values as the enumeration symbols.
+The POSIX standard calls for `_PC_*`, `_SC_*`, and `_SC_*` to be defined
+as C preprocessor macros.  GNU/Linux implements them as enumerations, but
+then turns around and defines macros with the exact same names and values
+as the enumeration symbols.
 ```
    enum
      {
@@ -162,94 +169,104 @@ same names and values as the enumeration symbols.
    #define _PC_2_SYMLINKS          _PC_2_SYMLINKS
      };
 ```
-Kinda silly, the sole purpose of these macros are just to meet the letter of the POSIX standard.  I can think
-of no other purpose they could serve.
+Kinda silly, the sole purpose of these macros are just to meet the
+letter of the POSIX standard.  I can think of no other purpose they
+could serve.
 
-In my own code I would have used different symbols for the enumerations, perhaps lowercase.  I understand
-GNU not wanting to pollute the global namespace.
+In my own code I would have used different symbols for the enumerations,
+perhaps lowercase.  I understand GNU not wanting to pollute the global
+namespace.
 
-A comment should have been added to this header file explaining what was being done.  Better yet, POSIX
-should be amended to allow for these names to be implemented as enumerations.
+A comment should have been added to this header file explaining what
+was being done.  Better yet, POSIX should be amended to allow for these
+names to be implemented as enumerations.
 
-I hate having to simultaneously program in more than one language at a time.  The less one has to use
-the C preprocessor the better.  Hopefully real modules will be coming to C sometime soon; its been 40 years 
-too late.  At least in C++ enumerations are typed.  C needs better type safety.
+I hate having to simultaneously program in more than one language at
+a time.  The less one has to use the C preprocessor the better.
+Hopefully real modules will be coming to C sometime soon; its been
+40 years  too late.  At least in C++ enumerations are typed.  C needs
+better type safety.
 
-## Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
+### Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
 I am making progress working my way through
-"Advanced Programming in the UNIX Environment" 3rd edition by W. Richard Stevens.
-The book has a website
-[APUE](http://apuebook.com/) with source code, but the version I am developing on GitHub
-has a more robust GNU Make based build.
+"Advanced Programming in the UNIX Environment" 3rd edition
+by W. Richard Stevens.  The book has a website
+[APUE](http://apuebook.com/)
+with source code, but the version I am developing on GitHub has a more
+robust GNU Make based build.
 
-[My APUE project](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/C/APUE)
-is actually two projects.  One is just working
-through the chapters of the APUE book.  The other is more interesting.
-I am creating an implementation of Stevens' UNIX System Programming API.
+[My APUE project](https://github.com/grscheller/APUE)
+is actually two projects.  One is just working through the
+chapters of the APUE book.  The other is more interesting.
+I am creating an implementation of Stevens' UNIX System
+Programming API:
 * API implementation: libapue.a and apue.h
 * GNU Make build as an initial template for future projects
 
 Currently I only have access to Linux based systems, but eventually wish
-to adapt to and test on other Unix like OS's.  Perhaps when completed
-and more thoroughly cross platform tested, I will spin off just this
-implementation and build as its own GitHub repository.
+to adapt to and test on other Unix like OS's.
 
-## C and C++ really are different languages \[2018-12-16\]:
+### C and C++ really are different languages \[2018-12-16\]:
 In one of my
 [scheller-linux-archives](https://github.com/grscheller/scheller-linux-archive)
-GIT repo's README.md files, I recently waxed poetic on the related topic of C and C++
-as "systems languages."  I thought this blog might be a better place for this material.
+GIT repo's README.md files, I recently waxed poetic on the related
+topic of C and C++ as "systems languages."  I thought this blog might
+be a better place for this material.
 
-C and C++ are best thought of as different languages.  The syntax of C++ is
-"more or less" a superset of C.  Both can be used to write anything from
-device drivers to GUI software, but C has some natural advantages over C++
-as a "low level language" for Linux.
+C and C++ are best thought of as different languages.  The syntax
+of C++ is "more or less" a super set of C.  Both can be used to
+write anything from device drivers to GUI software, but C has some
+natural advantages over C++ as a "low level language" for Linux.
 
-First, C and its predecessor B, a simplified BCLP, whose syntax were implemented
-using the DEC PDP-7 and PDP-11 assembly languages, mapped well upon the assembly
-languages of the day.  C becoming popular, kept future assembly languages compatible
-to it.  Also, C syntax was designed for easy parsing by the compiler.  This led to
-the syntax which arose.
+C and its predecessor B, a simplified BCLP, were implemented
+using the DEC PDP-7 and PDP-11 assembly languages. The syntax
+mapped well upon the assembly languages of the day.  C becoming
+popular, kept future assembly languages compatible to it.  Also,
+C syntax was designed for easy parsing by the compiler.  Hence
+leading to the syntax which arose.
 
-Also, C is the standard defacto ABI for Linux/POSIX/UNIX.  Before UNIX, the ABI
-(Application Binary Interface)used to call into an operating system was the
-hardware's assembly language.  To port an operating system to another hardware
-architecture meant basically rewriting it from the ground up.  With C, once you
-remapped it onto the new assembly language, much of what was previously developed
-could be reused.
+Also, C is the standard defacto ABI for Linux/POSIX/UNIX.
+Before UNIX, the ABI (Application Binary Interface)used to
+call into an operating system was the hardware's assembly
+language.  To port an operating system to another hardware
+architecture meant basically rewriting it from the ground up.
+With C, once you remapped it onto the new assembly language,
+much of what was previously developed could be reused.
 
-Thus the reason C is so natural as a systems language for Unix, is that, except
-for the isolated uses of assembly code, Unix kernels and device drivers are
-written in C.
+Thus the reason C is so natural as a systems language for Unix,
+is that, except for the isolated uses of assembly code, Unix
+kernels and device drivers are written in C.
 
-Different implementations of C++ are usually binary incompatible.  By using
-'extern "C" { ... }' directives, or foreign function interfaces in other languages,
-the C ABI becomes the lingua franca that glues code together.  This allows user code
-to easily communicate with the kernel, which is written in C.  Also, the kernel
-can easily communicate with device drivers, also written in C.
+Different implementations of C++ are usually binary incompatible.
+By using 'extern "C" { ... }' directives, or foreign function
+interfaces in other languages, the C ABI becomes the lingua franca
+that glues code together.  This allows user code to easily communicate
+with the kernel, which is written in C.  Also, the kernel can easily
+communicate with device drivers, also written in C.
 
-As system languages, C & C++ rely heavily on OS resources to do their work.
-With the right compiler options, C can produce freestanding software that
-can run on the "bare metal," i.e. embedded software.  Without ugly hacks,
-this can't be done for C++, Rust, Haskell, and other general purpose languages.
-When used idiomatically, these languages have abstractions which require OS
+As system languages, C & C++ rely heavily on OS resources to do
+their work.  With the right compiler options, C can produce
+freestanding software that can run on the "bare metal," i.e.
+embedded software.  Without ugly hacks, this can't be done for C++,
+Rust, Haskell, and other general purpose languages.  When used
+idiomatically, these languages have abstractions which require OS
 infrastructure to implement.
 
-Standards like POSIX and X/Open are very mature and make porting source code
-across architectures and OS's not only possible, but cost effective.
-These standards also serve to make C, and to a lesser extent C++, very hard
-to change.
+Standards like POSIX and X/Open are very mature and make porting
+source code across architectures and OS's not only possible, but
+cost effective.  These standards also serve to make C, and to a
+lesser extent C++, very hard to change.
 
-With 50 years hindsight, could a better low level language be developed?
-Most certainly.  Will a better, safer, language ever come along and replace C?
-Probably not in our lifetimes.  C is good enough and the price to replace it
-too high. 
+With 50 years hindsight, could a better low level language be
+developed?  Most certainly.  Will a better, safer, language ever
+come along and replace C?  Probably not in our lifetimes.  C is
+"good enough" and the price to replace it "too high." 
 
-## Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
+### Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
 I have always admired W. Richard Steven's books on Unix System
 programming.  Back in the early to mid 1990's, I thought someday
-I would work my way through them.  Well, I have finally gotten around
-to it, in 2018.
+I would work my way through them.  Well, I have finally gotten
+around to it, in 2018.
 
 Wanting to see what the C++ community was up to, I read
 Bjarne Stroustrup's "A Tour of C++" Second Edition.  I thought
@@ -261,47 +278,58 @@ it is I am trying to replace.  Thanks to the maturity and stability
 of the POSIX and X/Open standards, Steven's books are as relevant
 today as they were back in the 1990's.
 
-## Slowed up on Function Programming in Scala \[2018-03-01\]:
-I having trouble in chapter 9, Parser Combinators in [Functional Programming in
-Scala](https://www.manning.com/books/functional-programming-in-scala).  The concept of
-parsers is not the problem.  It is not having a partial working implementation of the library
-I am designing to be most frustrating.  My experience has been to get something real
-simple working, even if it just a "Hello World" boilerplate program, and rapid prototype
-functionality into it.  I am also good at taking a "Big Ball of Mud" production system and,
-like a bomb disposal expert, carefully refactor it to something actually aesthetically
-beautiful.  The concept of developing laws for a software design before it is even
-implemented, and then letting these laws guide the implementation, is something I will need to get 
-much better at doing.
+### Slowed up on Function Programming in Scala \[2018-03-01\]:
+I having trouble in chapter 9, Parser Combinators in
+[Functional Programming in Scala](https://www.manning.com/books/functional-programming-in-scala).
+The concept of parsers is not the problem.  It is not having a
+partial working implementation of the library I am designing to
+be most frustrating.  My experience has been to get something
+real simple working, even if it just a "Hello World" boilerplate
+program, and rapid prototype functionality into it.  I am also
+good at taking a "Big Ball of Mud" production system and,
+like a bomb disposal expert, carefully refactor it to something
+actually maintainable as well as aesthetically beautiful.  The
+concept of developing laws for a software design before it is
+even implemented, and then letting these laws guide the implementation,
+is something I will need to get much better at doing.
 
-## Markdown rendering errors \[2017-11-08\]:
-I noticed that both pandoc and GitHub render markdown documents with errors.  Consider
-my GitHub repo's
+### Markdown rendering errors \[2017-11-08\]:
+I noticed that both pandoc and GitHub render markdown documents
+with HT<L errors.  Consider my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
 file.  When I validate the HTML via the
 [W3C Markup Validation Service](https://validator.w3.org/),
-I find 41 errors in the HTML rendered by pandoc and 20 errors in the HTML generated by GitHub.
-If you run Firefox from the command line, both pandoc and GitHub renderings spew forth JavaScript
-errors.  Not just for my markdown, it seems to be universal for all GitHub rendered markdown.
+I found 41 errors in the HTML rendered by pandoc and 20 errors
+in the HTML generated by GitHub.  If you run Firefox from the
+command line, both pandoc and GitHub renderings spew forth
+JavaScript errors.  Not just for my markdown, it seems to be
+universal for all GitHub rendered markdown.
 
-Finding errors in the big-ball-of-mud that HTML has become is not really that surprising.
-What I find utterly jaw dropping is the lack of information and/or interest on the Web
-regarding the existence of these types of errors.
+Finding errors in the big-ball-of-mud that HTML has become is not
+really that surprising.  What I find utterly jaw dropping is the
+lack of information and/or interest on the Web regarding the
+existence of these types of errors!
 
-## Scala Implicits \[2017-08-01\]:
-There's seems to be a big hole in my Scala toolbox - Implicits.
-I like to make everything explicit.  I like code that you can reverse
-engineer easily.  I don't like hunting all over a code base to figure
-out the context in which a piece of code is executing.  For that 
-reason, I have tended not to use Scala implicit parameters and conversions.
+### Scala Implicits \[2017-08-01\]:
+There's seems to be a big hole in my Scala toolbox - __Implicits__.
+I like to make everything explicit.  I like code that you can
+reverse engineer easily.  I don't like hunting all over a code
+base to figure out the context in which a piece of code is
+executing.  For that reason, I have tended not to use Scala
+implicit parameters and conversions.
 
-After viewing [Martin Odersky's keynote talk](https://www.youtube.com/watch?v=Oij5V7LQJsA&t=190s) at
-Scala Days Chicago 2017, I realize that he has many of the same concerns.  I need to
-try to understand implicit parameters/conversions because that is an important direction
-the language is taking.  One good argument he makes is that the Reader Monad is "too powerful"
-for just the purpose of defining a context.  Implicit techniques are not only much simpler,
-they come with a substantially less computational price.  Supplying context should not require sequencing.
+After viewing
+[Martin Odersky's keynote talk](https://www.youtube.com/watch?v=Oij5V7LQJsA&t=190s)
+at Scala Days Chicago 2017, I realize that he has many of
+the same concerns.  I need to try to understand implicit
+parameters/conversions because that is an important direction
+the language is taking.  One good argument he makes is that
+the Reader Monad is "too powerful" for just the purpose of
+defining a context.  Implicit techniques are not only much
+simpler, they come with a substantially less computational
+price.  Supplying context should not require sequencing.
 
-## My evolution so far as a FP Scala Developer \[2017-07-02\]:
+### My evolution so far as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
@@ -311,33 +339,42 @@ they come with a substantially less computational price.  Supplying context shou
 7. Type level programming using type classes and type level features
 8. Category theory based programming using scalaz/cats libraries
 
-Currently, I am somewhere between steps 6 and 7.  I might go back and try Haskell
-again to help me tackle step 8.
+Currently, I am somewhere between steps 6 and 7.  I might go back
+and try Haskell again to help me tackle step 8.
 
-## My Scala programmer background \[2017-07-02\]:
-I don't come from a Java OOP background.  Python run-time OOP allowed me to finally
-understand C++ style compile-time OOP.  Professionally I have been able to apply these OOP skills to write
-very OOP MATLAB GUI programs, but my experience has been primarily in imperative non-OOP scientific applications programmer for the Department of Defense.
+### My Scala programmer background \[2017-07-02\]:
+I don't come from a Java OOP background.  Python run-time OOP allowed
+me to finally understand C++ style compile-time OOP.  Professionally
+I have been able to apply these OOP skills to write very OOP MATLAB
+GUI programs, but my experience has been primarily in imperative
+non-OOP scientific applications programmer for the Department of Defense.
 
-I am a Linux based developer having learned System V Unix while at Bell Laboratories in the late 80's.
-I gave up on Windows based development after reverse engineering enough of Microsoft Visual C++ 4.0
-Foundation Class Libraries to be disgusted with it.
+I am a Linux based developer having learned System V Unix while at
+Bell Laboratories in the late 80's.  I gave up on Windows based
+development after reverse engineering enough of Microsoft Visual
+C++ 4.0 Foundation Class Libraries and being disgusted with it.
 
-For some reason one day, I decided to teach myself Lisp.  This is something I totally failed at while a
-physics undergraduate in the early 1980's.  I wished to see if my increased level of programming maturity
-would allow me to learn it.  This led be to Racket(PLT Scheme) and eventually playing with Haskell.
-I have struggled with Haskell and I am not yet beyond a beginner level.  Despite a master's degree
-in mathematics, I found understanding its Category Theory aspects difficult.  I tried using the book
-[Real World Haskell](http://book.realworldhaskell.org/) by Bryan O'Sullivan, Don Stewart, and John Goerzen
-but was not ready for it.
-[Learn You a Haskell for Great Good!](http://learnyouahaskell.com/) by Miran Lipovaca was much more
-helpful to me.
+For some reason one day, I decided to teach myself Lisp.  This is
+something I totally failed at while a physics undergraduate in the
+early 1980's.  I wished to see if my increased level of programming
+maturity would allow me to learn it.  This led be to Racket(PLT Scheme)
+and eventually playing with Haskell.  I have struggled with Haskell
+and I am not yet beyond a beginner level.  Despite a master's degree
+in mathematics, I found understanding its Category Theory aspects
+difficult.  I tried using the book
+[Real World Haskell](http://book.realworldhaskell.org/)
+by Bryan O'Sullivan, Don Stewart, and John Goerzen but was not ready
+for it.
+[Learn You a Haskell for Great Good!](http://learnyouahaskell.com/)
+by Miran Lipovaca was much more helpful to me.
 
-After reading some of the Functional Programming academic papers, I decided I needed a good FP tutorial.
-For the past year or so, I have been working my way through the book 
-[Functional Programming
-in Scala](https://www.manning.com/books/functional-programming-in-scala) by 
-Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming Language.  You can follow my progress working through this book
-[here](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/Scala/fpinscala).
+After reading some of the Functional Programming academic papers,
+I decided I needed a good FP tutorial.  For the past year or so,
+I have been working my way through the book 
+[Functional Programming in Scala](https://www.manning.com/books/functional-programming-in-scala)
+by Paul Chiusano and Runar Bjarnason.  This led me to the Scala Programming
+Language.  You can follow my progress working through this book
+[here](https://github.com/grscheller/fpinscala).
 
-At this point, I am best described as a functional programming enthusiast/hobbyist. 
+At this point, I am best described as a functional programming
+enthusiast/hobbyist. 
