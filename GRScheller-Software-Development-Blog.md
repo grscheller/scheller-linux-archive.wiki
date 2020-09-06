@@ -83,9 +83,9 @@ environments to complement and interact with each other.
 I use shell environments to help manage my programming
 environments.
 
-### Split off envConf from scheller-linux-archive \[2020-07-01\]:
-I thought the envConf sub-project was sufficiently mature to be
-split into its own GIT repo named
+### Splitting off envConf from main repo \[2020-07-01\]:
+I thought the scheller-linux-archive envConf sub-project was
+sufficiently mature to be split into its own GIT repo named
 [scheller-environment-config](https://github.com/grscheller/scheller-environment-config).
 This project consistes of a common set of configuration files and
 shell startup scripts,that I use for all my sufficiently POSIX like
@@ -195,7 +195,7 @@ by W. Richard Stevens.  The book has a website
 with source code, but the version I am developing on GitHub has a more
 robust GNU Make based build.
 
-[My APUE project](https://github.com/grscheller/APUE)
+My [APUE](https://github.com/grscheller/APUE) project
 is actually two projects.  One is just working through the
 chapters of the APUE book.  The other is more interesting.
 I am creating an implementation of Stevens' UNIX System
@@ -329,7 +329,7 @@ defining a context.  Implicit techniques are not only much
 simpler, they come with a substantially less computational
 price.  Supplying context should not require sequencing.
 
-### My evolution so far as a FP Scala Developer \[2017-07-02\]:
+### My evolution as a FP Scala Developer \[2017-07-02\]:
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
