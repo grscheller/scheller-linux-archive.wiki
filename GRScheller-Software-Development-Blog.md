@@ -278,7 +278,7 @@ it is I am trying to replace.  Thanks to the maturity and stability
 of the POSIX and X/Open standards, Steven's books are as relevant
 today as they were back in the 1990's.
 
-### Slowed up on Function Programming in Scala \[2018-03-01\]:
+### Slowing up on FP in Scala \[2018-03-01\]:
 I having trouble in chapter 9, Parser Combinators in
 [Functional Programming in Scala](https://www.manning.com/books/functional-programming-in-scala).
 The concept of parsers is not the problem.  It is not having a
