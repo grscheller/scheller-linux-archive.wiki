@@ -14,17 +14,16 @@ is not a POSIX compliant shell.  The POSIX Shell specification
 say what a POSIX compliant shell must do when given a
 __POSIX complient__ script.  The specification does not say
 what a POSIX compliant shell should do when given a non-POSIX
-complient script.  A shell running in strict POSIX compliant
+complient script.  A shell running in strict POSIX compatibility
 mode is only limited to what it can do when given a POSIX
 compliant feature.  If a script runs on one POSIX compliant
 shell, there is no guarantee that it will run on another
-POSIX compliant shell, unless you educate yourself and limit
-yourself to only use POSIX compliant features.
+POSIX compliant shell.
 
 So, how does one test a shell script to make sure it contains
-no non-POXIX compliant features?  I find the ShellCheck
+only POXIX compliant features?  I find the ShellCheck
 utility a very valuable resource.  This is especially true
-when SchellCheck is paired with the Syntastic Vim plug-in.
+when ShellCheck is paired with the Syntastic Vim plug-in.
 
 Writing portable shell scripts can be a challenge.  Some
 people try to write in the most lowest common denominator
