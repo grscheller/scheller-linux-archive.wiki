@@ -2,12 +2,38 @@
 
 # Here are my GITHUB Repos:
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
-* [scheller-environment-config](https://github.com/grscheller/scheller-environment-config)
+* [shell-environment-config](https://github.com/grscheller/scheller-environment-config)
 * [intermediate-level-vim-notes](https://github.com/grscheller/intermediate-level-vim-notes)
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
-### Shell startup in historical context\[2020-07-28\]:
+### The "POSIX Shell" \[2020-11-12\]:
+There is no such thing as the POSIX shell.  POSIX shell is an
+IEEE/Open Group specification.  The original AT&T "Bourne Shell"
+is not a POSIX compliant shell.  The POSIX Shell specification
+say what a POSIX compliant shell must do when given a
+__POSIX complient__ script.  A POSIX compliant shell can do
+whatever it wants with a non-POSIX complient script.  A shell
+running in strict POSIX compliant mode is only limited to what
+it can do when given a POSIX compliant feature.  If a script
+runs on one POSIX compliant shell, there is no guarantee that
+it will run on another POSIX compliant shell unless you limit
+yourself to only POSIX compliant features.
+
+So, how does one test a shell script to make sure it contains
+no non-POXIX compliant features?  I find the ShellCheck
+utility a very valuable resource.  This is especially true
+when SchellCheck is paired with the Syntastic Vim plug-in.
+
+Writing portable shell scripts can be a challenge.  Some
+people try to write in the most lowest common denominator
+of shell to accomplish this.  I think this is a fool's errand.
+How can one design a script to work against every possible
+Bourne descendant shell ever to have existed, unless
+one tests it against every possible Bourne descendant
+shell ever to have existed?
+
+### Shell startup in historical context \[2020-07-28\]:
 Traditionally, a UNIX shell sets up an initial shell environment
 when logging into a system via a login shell.  The shell would
 source a file like ~/.profile to establish an initial $PATH and
