@@ -12,13 +12,14 @@ There is no such thing as the POSIX shell.  POSIX shell is an
 IEEE/Open Group specification.  The original AT&T "Bourne Shell"
 is not a POSIX compliant shell.  The POSIX Shell specification
 say what a POSIX compliant shell must do when given a
-__POSIX complient__ script.  A POSIX compliant shell can do
-whatever it wants with a non-POSIX complient script.  A shell
-running in strict POSIX compliant mode is only limited to what
-it can do when given a POSIX compliant feature.  If a script
-runs on one POSIX compliant shell, there is no guarantee that
-it will run on another POSIX compliant shell unless you limit
-yourself to only POSIX compliant features.
+__POSIX complient__ script.  The specification does not say
+what a POSIX compliant shell should do when given a non-POSIX
+complient script.  A shell running in strict POSIX compliant
+mode is only limited to what it can do when given a POSIX
+compliant feature.  If a script runs on one POSIX compliant
+shell, there is no guarantee that it will run on another
+POSIX compliant shell, unless you educate yourself and limit
+yourself to only use POSIX compliant features.
 
 So, how does one test a shell script to make sure it contains
 no non-POXIX compliant features?  I find the ShellCheck
