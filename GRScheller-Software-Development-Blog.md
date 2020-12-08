@@ -1,17 +1,18 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
 # Here are my GITHUB Repos:
+
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
-* [shell-environment-config](https://github.com/grscheller/scheller-environment-config)
 * [intermediate-level-vim-notes](https://github.com/grscheller/intermediate-level-vim-notes)
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
 ### The "POSIX Shell" \[2020-11-12\]:
+
 There is no such thing as the POSIX shell.  POSIX shell is an
 IEEE/Open Group specification.  The original AT&T "Bourne Shell"
 is not a POSIX compliant shell.  The POSIX Shell specification
-say what a POSIX compliant shell must do when given a
+says what a POSIX compliant shell must do when given a
 __POSIX complient__ script.  The specification does not say
 what a POSIX compliant shell should do when given a non-POSIX
 complient script.  A shell running in strict POSIX compatibility
@@ -34,6 +35,7 @@ one tests it against every possible Bourne descendant
 shell ever to have existed?
 
 ### Shell startup in historical context \[2020-07-28\]:
+
 Traditionally, a UNIX shell sets up an initial shell environment
 when logging into a system via a login shell.  The shell would
 source a file like ~/.profile to establish an initial $PATH and
@@ -94,7 +96,7 @@ configure shell behaviors which stayed consistent across
 all subsquent shell invocations.
 
 So, to correctly configure an initial shell environment, I
-put a hooks in my .rc files to source a file called `.env_init`
+put a hooks in my .rc files to source a file called `.envrc`
 to set up the initial environment if this had not aleady been
 done.  My .profile also sources this file.
 
@@ -109,15 +111,8 @@ environments to complement and interact with each other.
 I use shell environments to help manage my programming
 environments.
 
-### Splitting off envConf from main repo \[2020-07-01\]:
-I thought the scheller-linux-archive envConf sub-project was
-sufficiently mature to be split into its own GIT repo named
-[scheller-environment-config](https://github.com/grscheller/scheller-environment-config).
-This project consistes of a common set of configuration files and
-shell startup scripts,that I use for all my sufficiently POSIX like
-environments.
-
 ### Does Microsoft want ignorant end users? \[2019-03-23\]:
+
 Over the last 3 weeks I lost several days of effort getting an
 NVIDIA CUDA environment implemented on Windows 10 using Anaconda
 Python and the NVIDIA CUDA development kit.  The OEM laptop had a
@@ -170,6 +165,7 @@ that we see in Linux desktops environments where the terminal emulator
 is made very difficult for the end-users to stumble on.
 
 ### In the name of POSIX compliance \[2019-03-17\]:
+
 On GNU/Linux, at least Arch Linux using the GNU glibc library, there
 is a trick used in /usr/include/bits/confname.h, included by
 /usr/include/unistd.h, to define the `_SC_*`, `_PC_*`, and `_SC_*`
@@ -214,6 +210,7 @@ Hopefully real modules will be coming to C sometime soon; its been
 better type safety.
 
 ### Advanced Programming in the UNIX Environment (APUE) \[2019-01-16\]:
+
 I am making progress working my way through
 "Advanced Programming in the UNIX Environment" 3rd edition
 by W. Richard Stevens.  The book has a website
@@ -233,6 +230,7 @@ Currently I only have access to Linux based systems, but eventually wish
 to adapt to and test on other Unix like OS's.
 
 ### C and C++ really are different languages \[2018-12-16\]:
+
 In one of my
 [scheller-linux-archives](https://github.com/grscheller/scheller-linux-archive)
 GIT repo's README.md files, I recently waxed poetic on the related
@@ -289,6 +287,7 @@ come along and replace C?  Probably not in our lifetimes.  C is
 "good enough" and the price to replace it "too high." 
 
 ### Linux/Unix/POSIX Systems Programming \[2018-12-16\]:
+
 I have always admired W. Richard Steven's books on Unix System
 programming.  Back in the early to mid 1990's, I thought someday
 I would work my way through them.  Well, I have finally gotten
@@ -305,6 +304,7 @@ of the POSIX and X/Open standards, Steven's books are as relevant
 today as they were back in the 1990's.
 
 ### Slowing up on FP in Scala \[2018-03-01\]:
+
 I having trouble in chapter 9, Parser Combinators in
 [Functional Programming in Scala](https://www.manning.com/books/functional-programming-in-scala).
 The concept of parsers is not the problem.  It is not having a
@@ -320,6 +320,7 @@ even implemented, and then letting these laws guide the implementation,
 is something I will need to get much better at doing.
 
 ### Markdown rendering errors \[2017-11-08\]:
+
 I noticed that both pandoc and GitHub render markdown documents
 with HT<L errors.  Consider my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
@@ -337,6 +338,7 @@ lack of information and/or interest on the Web regarding the
 existence of these types of errors!
 
 ### Scala Implicits \[2017-08-01\]:
+
 There's seems to be a big hole in my Scala toolbox - __Implicits__.
 I like to make everything explicit.  I like code that you can
 reverse engineer easily.  I don't like hunting all over a code
@@ -356,6 +358,7 @@ simpler, they come with a substantially less computational
 price.  Supplying context should not require sequencing.
 
 ### My evolution as a FP Scala Developer \[2017-07-02\]:
+
 1. Using scala as a better java
 2. Mix of OOP + FP elements - avoiding vars and nulls
 3. Type level annotation - to get OOP and FP to play nice together
@@ -369,6 +372,7 @@ Currently, I am somewhere between steps 6 and 7.  I might go back
 and try Haskell again to help me tackle step 8.
 
 ### My Scala programmer background \[2017-07-02\]:
+
 I don't come from a Java OOP background.  Python run-time OOP allowed
 me to finally understand C++ style compile-time OOP.  Professionally
 I have been able to apply these OOP skills to write very OOP MATLAB
