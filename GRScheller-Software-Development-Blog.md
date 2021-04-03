@@ -391,17 +391,19 @@ I don't come from a Java OOP background.  Python run-time OOP allowed
 me to finally understand C++ style compile-time OOP.  Professionally
 I have been able to apply these OOP skills to write very OOP MATLAB
 GUI programs, but my experience has been primarily in imperative
-non-OOP scientific applications programmer for the Department of Defense.
+non-OOP scientific applications programmer for the Department of
+Defense and Bell Laboratories.  Pick up a lot of scripting tools
+while a system admin in the late 1990's and early 2000's.
 
 I am a Linux based developer having learned System V Unix while at
-Bell Laboratories in the late 80's.  I gave up on Windows based
-development after reverse engineering enough of Microsoft Visual
-C++ 4.0 Foundation Class Libraries and being disgusted with it.
+Bell Laboratories in the late 80's and early 90's.  I gave up on Windows
+based development after reverse engineering enough of Microsoft Visual
+C++ 4.0 Foundation Class Libraries to be disgusted by it.
 
 For some reason one day, I decided to teach myself Lisp.  This is
 something I totally failed at while a physics undergraduate in the
 early 1980's.  I wished to see if my increased level of programming
-maturity would allow me to learn it.  This led be to Racket(PLT Scheme)
+maturity would allow me to learn it.  This led be to Racket (PLT Scheme)
 and eventually playing with Haskell.  I have struggled with Haskell
 and I am not yet beyond a beginner level.  Despite a master's degree
 in mathematics, I found understanding its Category Theory aspects
