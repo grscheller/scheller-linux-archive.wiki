@@ -12,10 +12,10 @@ Recently I noticed that configuring Alacritty terminal emulator to start the fis
 caused environment variables to be defined which should not have been.  Also the $PATH
 was badly munged.  Making fish my login shell fixed the $PATH munging issues, but stuff
 configured from my POSIX startup scripts was still making it into my fish environment.
-Turns out that as of Gnome Shell 3.38.4, my ~/.profile was being NON-INTERACTIVELY sourced
-during the Gnome3 startup process!!!  Now, .profile is supposed to be sourced only by
-interactive shells.  Fixed the problem by putting an interactive shell test in .profile,
-like I have in my .bashrc and .shrc files.
+Turns out that as of Gnome Shell 3.38.4, my ~/.profile was being __NON-INTERACTIVELY__
+sourced during the Gnome3 startup process!!!  Now, .profile is supposed to be sourced
+only by interactive shells.  Fixed the problem by putting an interactive shell test in
+~/.profile, like I have in my ~/.bashrc and ~/.shrc files.
 
 This non-POSIX behavior might come in handy if I ever want to play around with an
 alternate location for $XDG_CONFIG_HOME.  This actually might be a good choice, just
