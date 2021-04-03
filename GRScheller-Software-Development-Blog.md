@@ -3,7 +3,8 @@
 # Here are my GITHUB Repos:
 
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
-* [intermediate-level-vim-notes](https://github.com/grscheller/intermediate-level-vim-notes)
+* [dotfiles](https://github.com/grscheller/dotfiles)
+* [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
