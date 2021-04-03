@@ -7,6 +7,13 @@
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
+### Gnome 3 Startup Behavior \[2001-04-03\]:
+Recently I noticed that configuring Alacritty terminal emulator to start the fish shell
+caused environment variables to be defined which should not have been.  Also the $PATH
+was badly munged.  Making fish my login shell fixed the $PATH munging issues, but stuff
+configured from my POSIX shell startup scripts was making it into my environment.  Turns
+out that as of Gnome Shell 3.38.4, my .profile was being non-interactively sourced!
+
 ### The "POSIX Shell" \[2020-11-12\]:
 
 There is no such thing as the POSIX shell.  POSIX shell is an
@@ -69,7 +76,7 @@ to computer, other times through a network terminal server,
 and, after logging in, be in a login shell.
 
 Later I would telnet or dial into the UNIX host via a DOS/Windows
-telnet or hyperterminal PC client.  Again, involking a login
+telnet or hyperterminal PC client.  Again, invoking a login
 shell.
 
 I first started using UNIX Desktop Environments via a DOS
@@ -93,7 +100,7 @@ in shell scripts and never used aliases at all - I may not
 have even known about .kshrc)  One file to establish a baseline
 environment for the initial shell invocation, and another to
 configure shell behaviors which stayed consistent across
-all subsquent shell invocations.
+all subsequent shell invocations.
 
 So, to correctly configure an initial shell environment, I
 put a hooks in my .rc files to source a file called `.envrc`
@@ -162,7 +169,7 @@ rat's arse about the curious end user wanting a deeper understanding
 of, and ability to leverage, their operating system.  This stinks of
 the same "at all costs protect end-users from themselves" mentality
 that we see in Linux desktops environments where the terminal emulator
-is made very difficult for the end-users to stumble on.
+is made very difficult for the new end-user to find.
 
 ### In the name of POSIX compliance \[2019-03-17\]:
 
