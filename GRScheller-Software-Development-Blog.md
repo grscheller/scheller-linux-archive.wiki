@@ -7,7 +7,7 @@
 * [fpinscala](https://github.com/grscheller/fpinscala)
 * [APUE](https://github.com/grscheller/APUE)
 
-### Gnome 3 Startup Behavior \[2001-04-03\]:
+### Gnome 3 Startup Behavior \[2021-04-03\]:
 Recently I noticed that configuring Alacritty terminal emulator to start the fish shell
 caused environment variables to be defined which should not have been.  Also the $PATH
 was badly munged.  Making fish my login shell fixed the $PATH munging issues, but stuff
