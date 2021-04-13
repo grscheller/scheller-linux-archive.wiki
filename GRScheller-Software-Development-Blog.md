@@ -2,11 +2,9 @@
 
 # Here are my GITHUB Repos:
 
-* [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 * [dotfiles](https://github.com/grscheller/dotfiles)
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
-* [fpinscala](https://github.com/grscheller/fpinscala)
-* [APUE](https://github.com/grscheller/APUE)
+* [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 
 ### Gnome 3 Startup Behavior \[2021-04-03\]:
 Recently I noticed that configuring Alacritty terminal emulator to start the fish shell
@@ -29,11 +27,11 @@ IEEE/Open Group specification.  The original AT&T "Bourne Shell"
 is not a POSIX compliant shell.  The POSIX Shell specification
 says what a POSIX compliant shell must do when given a
 __POSIX complient__ script.  The specification does not say
-what a POSIX compliant shell should do when given a non-POSIX
-complient script.  A shell running in strict POSIX compatibility
-mode is only limited to what it can do when given a POSIX
-compliant feature.  If a script runs on one POSIX compliant
-shell, there is no guarantee that it will run on another
+what a POSIX compliant shell should do, or not do, when given a
+non-POSIX complient script.  A shell running in strict POSIX
+compatibility mode is only limited to what it can do when given
+a POSIX compliant feature.  If a script runs on one POSIX
+compliant shell, there is no guarantee that it will run on another
 POSIX compliant shell.
 
 So, how does one test a shell script to make sure it contains
