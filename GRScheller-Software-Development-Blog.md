@@ -14,14 +14,14 @@ configured only in my POSIX startup scripts was still making it into my fish env
 Turns out, that as of at least Gnome Shell 3.38.4, Gnome Display Manager (GDM) was causing
 this.
 
-GDM was __NON-INTERACTIVELY__ sourcing my `~/.profile` with /etc/gdm/Xsession using /bin/sh
+GDM __NON-INTERACTIVELY__ sources my `~/.profile` with /etc/gdm/Xsession using /bin/sh
 during the Gnome3 startup process!!!  Now, ~/.profile is supposed to be sourced
 only by interactive shells.  Fixed the problem by putting an interactive shell test in
 ~/.profile, like I have in my ~/.bashrc and ~/.shrc files.
 
-This sourcing behavior might come in handy if I ever want to play around with an
-alternate location for $XDG_CONFIG_HOME.  This actually might be a good choice, just
-would have preferred to have some heads up on this behavior.
+This sourcing behavior might come in handy, especially if I ever want to play around
+alternate $XDG_CONFIG_HOME configurations.  Just wished I would have been given
+a heads up on this behavior.
 
 ### The "POSIX Shell" \[2020-11-12\]:
 
@@ -119,7 +119,7 @@ done.  My .profile also sources this file.
 No shell variables get "exported" in my rc files.
 Don't need to unless I wanted programs other than the
 shell to see them.  In that case it would be better to put
-such exports in my surrogate for .profile, `.env_init`.
+such exports in my surrogate for .profile, `.envrc`.
 
 I see the desktop environment as an extension to the command
 line environment.  I wish my command line and desktop
