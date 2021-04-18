@@ -234,8 +234,9 @@ by W. Richard Stevens.  The book has a website
 with source code, but the version I am developing on GitHub has a more
 robust GNU Make based build.
 
-My [APUE](https://github.com/grscheller/APUE) project
-is actually two projects.  One is just working through the
+My
+[APUE](https://github.com/grscheller/scheller-linux-archive/tree/master/grok/C/APUE)
+project is actually two projects.  One is just working through the
 chapters of the APUE book.  The other is more interesting.
 I am creating an implementation of Stevens' UNIX System
 Programming API:
@@ -338,7 +339,7 @@ is something I will need to get much better at doing.
 ### Markdown rendering errors \[2017-11-08\]:
 
 I noticed that both pandoc and GitHub render markdown documents
-with HT<L errors.  Consider my GitHub repo's
+with HTML errors.  Consider my GitHub repo's
 [README.md](https://github.com/grscheller/scheller-linux-archive/blob/master/README.md)
 file.  When I validate the HTML via the
 [W3C Markup Validation Service](https://validator.w3.org/),
