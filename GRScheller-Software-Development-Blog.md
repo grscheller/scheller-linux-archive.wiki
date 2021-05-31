@@ -179,7 +179,7 @@ When I ran a pyTorch python program, it failed to use CUDA.
 
 So, went to open Control Panel, Control Panel program not on start
 menu.  Something called "Settings App."  OK, cell phone terminology.
-Opened this and selected Devices.  I just assumed this was now the name
+Opened this and selected Devices.  I just assumed this was the name
 of the device configuration tool in Windows now, like
 how Windows 3.11 Program Manager evolved into the Taskbar and 
 Windows 3.11 File Manager evolved into Windows Explorer.  Bad assumption.
