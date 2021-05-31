@@ -30,7 +30,7 @@ artifact of this, in the Scala 3.0.0 REPL
 ```
 
 This is due to this version string being defined in the 2.13.15 standard
-library.  In Scala 3.0.0, but not any out of the box 2.13.* version,
+library.  In Scala 3.0.0, but not any of the out-of-the-box 2.13.* versions,
 
 ```
    scala> dotty.tools.dotc.config.Properties.versionString
