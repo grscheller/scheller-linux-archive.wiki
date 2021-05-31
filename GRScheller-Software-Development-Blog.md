@@ -6,6 +6,40 @@
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 
+### Finally making progress with Scala again \[2021-05-31\]:
+
+After 3 years of stagnating with Scala, I am finally making some forward progress.
+I have sorted out many of the various overloaded meanings of implicit in Scala 2,
+just in time for this to all change for Scala 3.  In Scala 2, implicit conversions,
+implicit classes, and implicit values for implicit parameters are all different
+concepts.  Now I have to learn how all these have been cleaned up in Scala 3.
+
+I really want to like SBT, but there is still too much opaque magic going on.
+When I invoking SBT 1.5.0 on a Scala 3.0.0 project, the first thing it did was
+to download, locally install, and use SBT 1.5.2.  Nothing in the configuration
+files I created said anything about using a different version of SBT.  I have
+no clue where this choice of SBT is coming from nor is it obvious to me even to
+know where to start looking for where this is configured.
+
+Scala 3.0.0 reuses the same standard libraries as Scala 2.13.15.  As an
+artifact of this, in the Scala 3.0.0 REPL
+
+```
+   scala> scala.util.Properties.versionString
+   val res1: String = version 2.13.5
+```
+
+This is due to this version string being defined in the 2.13.15 standard
+library.  In Scala 3.0.0, but not any out of the box 2.13.* version,
+
+```
+   scala> dotty.tools.dotc.config.Properties.versionString
+   val res0: String = version 3.0.0
+```
+
+So, there seems to be no "standard" way to universally check the version
+of Scala you are running on at either run time or in the REPL.
+
 ### Gnome 3 Startup Behavior \[2021-04-18\]:
 Recently I noticed that configuring Alacritty terminal emulator to start the fish shell
 caused environment variables to be defined which should not have been.  Also the $PATH
@@ -145,11 +179,12 @@ When I ran a pyTorch python program, it failed to use CUDA.
 
 So, went to open Control Panel, Control Panel program not on start
 menu.  Something called "Settings App."  OK, cell phone terminology.
-Opened this and selected Devices.  I assumed this was what Device
-Manager had become, like how Windows 3.11 Program Manager evolved
-into the Taskbar and Windows 3.11 File Manager evolved into Windows
-Explorer.  Bad assumption.  Was there no way to list the devices on
-the PCI bus and their associated device drivers anymore???
+Opened this and selected Devices.  I just assumed this was now the name
+of the device configuration tool in Windows now, like
+how Windows 3.11 Program Manager evolved into the Taskbar and 
+Windows 3.11 File Manager evolved into Windows Explorer.  Bad assumption.
+Was there no way to list the devices on the PCI bus and their associated
+device drivers anymore???
 
 At this point, all MS had to do was leave a Device Manager link right
 there, for me to find, not create something called "Settings App" which
@@ -159,12 +194,14 @@ in some 10 year old blog post and, not expecting anything to happen, typed
 Device Manager into the Start Menu.  Lo and behold, good old Device Manager
 launched.  With an "!" point on the icon for the NVIDIA card.  Drilling
 down on the icon I discover an error message:
+
 ```
    Windows cannot verify the digital signature for the drivers
    required for this device. A recent hardware or software change
    might have installed a file that is signed incorrectly or damaged,
    or that might be malicious software from an unknown source. (Code 52)
 ```
+
 Some web searching on this terminology and "Code 52" identified the problem,
 Windows was using Secure Boot to "blacklist" the NVIDIA drivers I installed.
 
@@ -191,6 +228,7 @@ The POSIX standard calls for `_PC_*`, `_SC_*`, and `_SC_*` to be defined
 as C preprocessor macros.  GNU/Linux implements them as enumerations, but
 then turns around and defines macros with the exact same names and values
 as the enumeration symbols.
+
 ```
    enum
      {
@@ -207,6 +245,7 @@ as the enumeration symbols.
    #define _PC_2_SYMLINKS          _PC_2_SYMLINKS
      };
 ```
+
 Kinda silly, the sole purpose of these macros are just to meet the
 letter of the POSIX standard.  I can think of no other purpose they
 could serve.
@@ -240,6 +279,7 @@ project is actually two projects.  One is just working through the
 chapters of the APUE book.  The other is more interesting.
 I am creating an implementation of Stevens' UNIX System
 Programming API:
+
 * API implementation: libapue.a and apue.h
 * GNU Make build as an initial template for future projects
 
