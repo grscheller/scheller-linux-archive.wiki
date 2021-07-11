@@ -6,6 +6,27 @@
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 
+### Bike shedding my Neovim configuration \[2021-07-11\]:
+
+In the last 2 months I have redone my Neovim configuration several times.  I now
+use `~/.config/nvim/init.lua`.  I am sorting out `neovim/nvim-lspconfig` as well
+as `scalameta/nvim-metals` for Scala and `simrat39/rust-tools.nvim` to configure
+the rust-analizer LSP server for Rust development.
+
+I have a lot of tweaking to do, but I finally got Metals to work with Scala 3 code
+on Arch Linux.  The problem was that it was using the wrong version of the Scala
+compiler.  By dropping `val scala3Version = "3.0.0"` from the top of build.sbt
+and hardcoding the version later on, things worked.  Metals must grok build.sbt
+at a very early stage to determine the version of the Scala compiler to use.
+
+Still can't figure out why lspconf configured pyright is failing to find my Python
+libraries in a very simple project where I have a very simple `$PYTHONPATH`,
+`lib:../lib`, available in the environment.
+
+In the Scala 3 code in question, `grok/Scala3/scalaImplicits` from my
+`scheller-linux-archive` GitHub repo, is a translation of my
+Scala 2 version here, `grok/Scala2/learnScala/implicits`.
+
 ### Finally making progress with Scala again \[2021-05-31\]:
 
 After 3 years of stagnating with Scala, I am finally making some forward progress.
