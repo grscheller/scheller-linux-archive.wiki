@@ -8,10 +8,10 @@
 
 ### Bike shedding my Neovim configuration \[2021-07-11\]:
 
-In the last 2 months I have redone my Neovim configuration several times.  I now
-use `~/.config/nvim/init.lua`.  I am sorting out `neovim/nvim-lspconfig` as well
-as `scalameta/nvim-metals` for Scala and `simrat39/rust-tools.nvim` to configure
-the rust-analizer LSP server for Rust development.
+In the last 2 months I have redone my Neovim configuration several times.  Now I am
+using `~/.config/nvim/init.lua` for my config.  I am sorting out `neovim/nvim-lspconfig`
+as well as `scalameta/nvim-metals` for Scala development and `simrat39/rust-tools.nvim`
+to configure the rust-analizer LSP server for Rust development.
 
 I have a lot of tweaking to do, but I finally got Metals to work with Scala 3 code
 on Arch Linux.  The problem was that it was using the wrong version of the Scala
