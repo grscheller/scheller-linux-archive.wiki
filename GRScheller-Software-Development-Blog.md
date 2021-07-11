@@ -19,13 +19,14 @@ compiler.  By dropping `val scala3Version = "3.0.0"` from the top of build.sbt
 and hardcoding the version later on, things worked.  Metals must grok build.sbt
 at a very early stage to determine the version of the Scala compiler to use.
 
+The Scala 3 code in question, `grok/Scala3/scalaImplicits` from my
+`scheller-linux-archive` GitHub repo, is a translation of a
+Scala 2 version, `grok/Scala2/learnScala/implicits`, which explored Scala
+implicits.
+
 Still can't figure out why lspconf configured pyright is failing to find my Python
 libraries in a very simple project where I have a very simple `$PYTHONPATH`,
 `lib:../lib`, available in the environment.
-
-In the Scala 3 code in question, `grok/Scala3/scalaImplicits` from my
-`scheller-linux-archive` GitHub repo, is a translation of my
-Scala 2 version here, `grok/Scala2/learnScala/implicits`.
 
 ### Finally making progress with Scala again \[2021-05-31\]:
 
