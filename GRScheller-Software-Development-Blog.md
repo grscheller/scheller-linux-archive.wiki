@@ -96,7 +96,7 @@ POSIX compliant shell.
 So, how does one test a shell script to make sure it contains
 only POXIX compliant features?  I find the ShellCheck
 utility a very valuable resource.  This is especially true
-when ShellCheck is paired with the Syntastic Vim plug-in.
+when ShellCheck is paired with the Syntastic Vim plugin.
 
 Writing portable shell scripts can be a challenge.  Some
 people try to write in the most lowest common denominator
