@@ -23,7 +23,7 @@ anything other than EGL.
 Final I got a laptop at work where the UEFI BIOS was not locked down.  I installed
 Arch Linux and NOT the NVIDIA proprietary drivers.  I was worried that learning the
 Sway keybindings would be a burden, but with Sway the keybindings seem natural and
-intuitive.  Unlike keybindings associated with various IDE's I've used off and on
+intuitive, unlike keybindings associated with various IDE's I've used off and on
 over the years.
 
 I was pleasantly surprised to find that out-of-the-box Sway is mouse focused.
