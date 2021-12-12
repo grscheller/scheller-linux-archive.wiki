@@ -32,7 +32,7 @@ The amount of unnecessary window shuffling has become non-existent.  The desktop
 feels very light weight and fast.
 
 I have decided to abandon using NVIDIA proprietary drives and if possible NVIDIA hardware.
-Both work and personal laptops have hybrid Intel/NVIDIA chipsets.  Both Intel i915 and
+Both personal and work laptops have hybrid Intel/NVIDIA chipsets.  Both Intel i915 and
 nouveau kernel modules are loaded.  Not entirely sure which chipsets are actually being
 used by Wayland.
 
