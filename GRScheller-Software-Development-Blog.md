@@ -6,6 +6,29 @@
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
 
+### Dropping Gnome 3 in favor of Sway \[2021-12-12\]:
+
+I wish I did this a year ago, maybe several years ago if I went with i3 first.
+
+What was holding me back was the proprietary NVIDIA drives my laptop used.
+I had chosen GNOME3 because that was what I was forced to use at work and that
+was the only thing that seemed to work on my laptop several years ago.
+
+Final I got a laptop at work where the UEFI BIOS was not locked down.  I installed
+Arch Linux and NOT the NVIDIA proprietary drivers.  I was worried that learning the
+Sway keybindings would be a burden, but with Sway the keybindings seem natural and
+intuitive.  Unlike keybindings associated with various IDE's I've used off and on
+over the years.
+
+I was pleasantly surprised to find that out-of-the-box Sway is mouse focused.
+I believe sloppy mouse focused, but it is hard to tell with a tiling window manager.
+The amount of unnecessary window shuffling has has become non-existent.  The desktop
+feels very light weight and fast.
+
+I am happy that I finally get to use Wayland.  Even the X Server/XFree86 release
+manager, Adam Jackson from Red Hat, recommends everyone
+[migrate to Wayland](https://ajaxnwnk.blogspot.com/2020/10/on-abandoning-x-server.html).   
+ 
 ### Bike shedding my Neovim configuration \[2021-07-11\]:
 
 In the last 2 months I have redone my Neovim configuration several times.  Now I am
