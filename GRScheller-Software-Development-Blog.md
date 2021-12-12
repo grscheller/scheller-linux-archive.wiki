@@ -11,8 +11,14 @@
 I wish I did this a year ago, maybe several years ago if I went with i3 first.
 
 What was holding me back was the proprietary NVIDIA drives my laptop used.
-I had chosen GNOME3 because that was what I was forced to use at work and that
-was the only thing that seemed to work on my laptop several years ago.
+I had chosen GNOME3 because that was what I was forced to use at work and
+it was the only thing that seemed to work with my laptop several years ago.
+I knew Wayland was on the horizon and I wanted a WM that supported it.
+
+I was pleased to hear that the NVIDIA drivers were finally going to support
+GBM.  My hopes were dashed when I learned this was only for new video cards.
+The NVIDIA cards in my personal and work laptops were never going to support
+anything other than EGL.
 
 Final I got a laptop at work where the UEFI BIOS was not locked down.  I installed
 Arch Linux and NOT the NVIDIA proprietary drivers.  I was worried that learning the
@@ -24,6 +30,11 @@ I was pleasantly surprised to find that out-of-the-box Sway is mouse focused.
 I believe sloppy mouse focused, but it is hard to tell with a tiling window manager.
 The amount of unnecessary window shuffling has has become non-existent.  The desktop
 feels very light weight and fast.
+
+I have decided to abandon using NVIDIA proprietary drives and if possible NVIDIA hardware.
+Both work and personal laptops have hybrid Intel/NVIDIA chipsets.  Both Intel i915 and
+nouveau kernel modules are loaded.  Not entirely sure which chipsets are actually being
+used by Wayland.
 
 I am happy that I finally get to use Wayland.  Even the X Server/XFree86 release
 manager, Adam Jackson from Red Hat, recommends everyone
