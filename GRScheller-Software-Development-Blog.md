@@ -1,6 +1,6 @@
 ![Bethlehem Steel](http://lehigh.happeningmag.com/wp-content/uploads/2013/07/Bethlehem-Steel.jpg)
 
-# Here are my GITHUB Repos:
+### Here are my GITHUB Repos:
 
 * [dotfiles](https://github.com/grscheller/dotfiles)
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
@@ -28,7 +28,7 @@ over the years.
 
 I was pleasantly surprised to find that out-of-the-box Sway is mouse focused.
 I believe sloppy mouse focused, but it is hard to tell with a tiling window manager.
-The amount of unnecessary window shuffling has has become non-existent.  The desktop
+The amount of unnecessary window shuffling has become non-existent.  The desktop
 feels very light weight and fast.
 
 I have decided to abandon using NVIDIA proprietary drives and if possible NVIDIA hardware.
