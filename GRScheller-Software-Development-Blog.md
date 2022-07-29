@@ -26,14 +26,13 @@ Sway keybindings would be a burden, but with Sway the keybindings seem natural a
 intuitive, unlike keybindings associated with various IDE's I've used off and on
 over the years.
 
-I was pleasantly surprised to find that out-of-the-box Sway is mouse focused.
-I believe sloppy mouse focused, but it is hard to tell with a tiling window manager.
-The amount of unnecessary window shuffling has become non-existent.  The desktop
-feels very light weight and fast.
+I was pleasantly surprised to find that out-of-the-box Sway is sloppy mouse focused,
+though with a tiling WM this is not as important anymore.  The amount of unnecessary
+window shuffling has become non-existent.  The desktop feels very light weight and fast.
 
 I have decided to abandon using NVIDIA proprietary drives and if possible NVIDIA hardware.
-Both personal and work laptops have hybrid Intel/NVIDIA chipsets.  Both Intel i915 and
-nouveau kernel modules are loaded.  Not entirely sure which chipsets are actually being
+Both personal and work laptops have hybrid Intel/NVIDIA chip sets.  Both Intel i915 and
+nouveau kernel modules are loaded.  Not entirely sure which chip sets are actually being
 used by Wayland.
 
 I am happy that I finally get to use Wayland.  Even the X Server/XFree86 release
