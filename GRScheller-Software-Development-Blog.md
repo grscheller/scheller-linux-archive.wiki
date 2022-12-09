@@ -34,8 +34,8 @@ nouveau kernel modules are loaded.  Not entirely sure which chip sets are actual
 used by Wayland.
 
 I am happy that I finally get to use Wayland.  Even the X Server/XFree86 release
-manager, Adam Jackson from Red Hat, recommends everyone
-[migrate to Wayland](https://ajaxnwnk.blogspot.com/2020/10/on-abandoning-x-server.html).   
+manager, Adam Jackson from Red Hat, recommends its time we start to
+[migrate off Xorg](https://ajaxnwnk.blogspot.com/2020/10/on-abandoning-x-server.html).   
  
 ### Bike shedding my Neovim configuration \[2021-07-11\]:
 
