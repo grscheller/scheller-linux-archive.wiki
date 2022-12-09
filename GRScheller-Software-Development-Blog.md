@@ -487,7 +487,7 @@ I don't come from a Java OOP background.  Python run-time OOP allowed
 me to finally understand C++ style compile-time OOP.  Professionally
 I have been able to apply these OOP skills to write very OOP MATLAB
 GUI programs, but my experience has been primarily in imperative
-non-OOP scientific applications programmer for the Department of
+non-OOP scientific applications programming for the Department of
 Defense and Bell Laboratories.  Pick up a lot of scripting tools
 while a system admin in the late 1990's and early 2000's.
 
