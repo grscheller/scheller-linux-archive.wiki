@@ -1,8 +1,33 @@
-### Here are my GITHUB Repos:
+### Here are my GITHUB Repositories:
 
 * [dotfiles](https://github.com/grscheller/dotfiles)
+  * [nvim](https://github.com/grscheller/nvim)
+  * [fish](https://github.com/grscheller/fish)
+  * [home](https://github.com/grscheller/home)
+  * [sway-env](https://github.com/grscheller/sway-env)
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
+
+### Almost forgotten about this "blog" \[2023-06-03\]:
+
+While determining how likely one of my GitHub repositories will come up on an internet
+search, I stumbled upon this blog of mine. I figured its time I give it a little love.
+
+One thing I have started doing differently is use only one space between sentences.
+Probably won't have any effect on the rendered Markdown produced for this blog. I noticed
+while editing progress reports from fellow to upper management that everyone below the age
+of about 35 never uses two spaces between sentences.
+
+When in nvim help, whether the documentation uses 2 or 1 spaces between sentences is a way
+to know if you are looking at newer neovim or older vim stuff.
+
+As I write this, I feel completely handicapped by the native txt editing interface GitHub
+provides. It is not as bad as the ones provides by email web interfaces and Microsoft 360,
+but it is not Neovim. I won't hold my breath waiting for a vim based interface. Probably
+start editing this with nvim in a terminal and cut-n-paste here.
+
+Interesting that GitHub editing client is pegging "Neovim" and "nvim" as spelling mistakes,
+but not Emacs, Vim, nor Nano.    
 
 ### Dropping Gnome 3 in favor of Sway \[2021-12-12\]:
 
