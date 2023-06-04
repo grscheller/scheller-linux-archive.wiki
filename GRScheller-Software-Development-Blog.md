@@ -22,12 +22,12 @@ In nvim help whether the documentation uses 2 or 1 spaces between sentences is a
 if you are looking at newer Neovim or older Vim stuff.
 
 As I write this, I feel completely handicapped by the native text editing interface GitHub
-provides. It is not as bad as the ones provides by email web interfaces and Microsoft 360,
-but it is not Neovim. I won't hold my breath waiting for a vim based interface. Probably
+provides. It is not as bad as the ones provides by email and Microsoft 360 web clients,
+but it is not Neovim. I won't hold my breath waiting for a Vim based interface. Probably
 start editing this with nvim in a terminal and cut-n-paste here.
 
-Interesting that GitHub editing client is pegging "Neovim" and "nvim" as spelling mistakes,
-but not Emacs, Vim, nor Nano.    
+I find it interesting that the GitHub editing client is pegging "Neovim" and "nvim" as
+spelling mistakes, but not Emacs, Vim, nor Nano.    
 
 ### Dropping Gnome 3 in favor of Sway \[2021-12-12\]:
 
