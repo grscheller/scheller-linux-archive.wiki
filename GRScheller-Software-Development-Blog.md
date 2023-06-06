@@ -18,7 +18,7 @@ Won't have any effect on the rendered Markdown produced for this blog. At work I
 that everyone below the age of about 35 never uses two spaces between sentences.  Time to
 help progress the English language.
 
-In nvim help whether the documentation uses 2 or 1 spaces between sentences is a way to know
+In nvim help whether the documentation uses 1 or 2 spaces between sentences is a way to know
 if you are looking at newer Neovim or older Vim stuff.
 
 As I write this, I feel completely handicapped by the native text editing interface GitHub
