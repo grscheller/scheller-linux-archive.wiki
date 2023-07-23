@@ -5,8 +5,22 @@
   * [fish](https://github.com/grscheller/fish)
   * [home](https://github.com/grscheller/home)
   * [sway-env](https://github.com/grscheller/sway-env)
+* [fpinScala3Stdlib](https://github.com/grscheller/fpinScala3Stdlib)
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
+
+### New GitHub repo for fpinscala \[2023-07-04\]:
+
+Started new repo: *grscheller/fpinScala3Stdlin* to update the work done in my
+*grscheller/scheller-linux-archive* "mosh pit" repo. The purpose of this repo
+is not to recreate an entire FP infrastructure from scratch. Instead it is to
+leverage the Scala Standard libraries and selected external libraries to give
+*efficient* examples of functional programming.
+
+I was originally inspired to do this from
+[ShapelessCat's version](https://github.com/ShapelessCat/fpinscala3)
+updated for Scala 3. At this point, I will use Chiusano's and Bjarnason's
+book more for inspiration than as a tutorial.
 
 ### Almost forgot about this "blog" \[2023-06-03\]:
 
