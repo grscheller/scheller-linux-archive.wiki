@@ -11,14 +11,17 @@
 
 ### New GitHub repo for fpinscala \[2023-07-04\]:
 
-Started new repo: *grscheller/fpinScala3Stdlin* to update the work done in my
-*grscheller/scheller-linux-archive* "mosh pit" repo. The purpose of this repo
-is not to recreate an entire FP infrastructure from scratch. Instead it is to
-leverage the Scala Standard libraries and selected external libraries to give
-*efficient* examples of functional programming.
+Started new repo: **grscheller/fpinScala3Stdlib** to update the work done in my
+**grscheller/scheller-linux-archive** repo where I was working my way through the book
+[Functional Programming in Scala](https://www.manning.com/books/functional-programming-in-scala)
+by Paul Chiusano and Runar Bjarnason.
+
+The direction of this effort is no longer to recreate an entire FP infrastructure
+from scratch. Instead it is to leverage the Scala Standard libraries and selected
+external libraries to give *efficient* examples of functional programming.
 
 I was originally inspired to do this from
-[ShapelessCat's version](https://github.com/ShapelessCat/fpinscala3)
+[ShapelessCat/fpinscala3](https://github.com/ShapelessCat/fpinscala3)
 updated for Scala 3. At this point, I will use Chiusano's and Bjarnason's
 book more for inspiration than as a tutorial.
 
