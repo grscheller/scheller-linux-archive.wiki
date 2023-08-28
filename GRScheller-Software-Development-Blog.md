@@ -5,9 +5,10 @@
   * [fish](https://github.com/grscheller/fish)
   * [home](https://github.com/grscheller/home)
   * [sway-env](https://github.com/grscheller/sway-env)
-* [fpinScala3Stdlib](https://github.com/grscheller/fpinScala3Stdlib)
+* [datastructures](https://github.com/grscheller/datastructures)
 * [neovim-notes](https://github.com/grscheller/neovim-notes)
 * [scheller-linux-archive](https://github.com/grscheller/scheller-linux-archive)
+* [fpinScala3Stdlib](https://github.com/grscheller/fpinScala3Stdlib)
 
 ### New GitHub repo for fpinscala \[2023-07-04\]:
 
